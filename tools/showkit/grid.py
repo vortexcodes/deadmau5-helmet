@@ -92,7 +92,7 @@ def phase_table(d, spb, anchor, holds=(), span_bars=8):
     s16 = spb / 4
 
     def late(t):
-        return sum(s for at, s in holds if t >= at)
+        return held(t, holds)
     while True:
         lo = t0 + bar * 4 * spb
         if lo + late(lo) >= dur - 1:
@@ -107,6 +107,18 @@ def phase_table(d, spb, anchor, holds=(), span_bars=8):
     return rows, t0
 
 
+def held(t, holds):
+    """How late the music is at grid time t, as `write` applies holds: each hold is
+    compared with the time already moved by the holds before it.  (Summing every hold
+    with at <= t compared held times with an unheld one, which was right for one hold
+    and wrong once several add up.)"""
+    h = 0.0
+    for at, s in sorted(holds):
+        if t + h >= at - 1e-9:
+            h += s
+    return h
+
+
 def parse_holds(s):
     return [tuple(float(x) for x in h.split(":")) for h in s.split(",")] if s else []
 
@@ -116,7 +128,7 @@ def fold_print(d, spb, t0, holds, lo, hi):
     tt = d["tt"]
 
     def late(t):
-        return sum(s for at, s in holds if t >= at)
+        return held(t, holds)
     for nm, _, _ in BANDS:
         e = d[nm + "_od"]
         o = np.zeros(16)
