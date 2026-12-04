@@ -208,7 +208,16 @@ def cmd_write(a):
         f.write("".join("%.6f\n" % t for t in ts))
     print("wrote %s: %d beats, %d bars, bar 0 at %.3f s, %.3f BPM" % (p, len(ts), len(ts) // 4, t0, 60 / a.spb))
     npz = os.path.join("shows", a.base + ".analysis.npz")
-    if os.path.exists(npz):
+    if not os.path.exists(mp3):
+        # No audio here (a cloud session: MP3s are never committed). Keep the
+        # analysis's frame curves, put the new grid in, and carry the per-bar
+        # fields over by time; a machine with the audio rebuilds them properly.
+        if not os.path.exists(npz):
+            sys.exit("no %s and no %s: nothing to build from" % (mp3, npz))
+        import mau5fx, mau5show
+        mau5show.regrid_analysis(npz, mau5fx.Beats.from_file(p).times)
+        print("no audio: regridded %s from its cached curves (levels and chroma carried over by time)" % npz)
+    elif os.path.exists(npz):
         os.remove(npz)
     subprocess.run([sys.executable, "mau5show.py", "build", mp3], check=True)
 

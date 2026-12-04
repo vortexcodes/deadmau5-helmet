@@ -323,6 +323,82 @@ OVERLAYS = {
 }
 
 
+def _overlap(lo, hi, edges):
+    """How much of [lo, hi) each interval [edges[j], edges[j+1]) covers."""
+    a = np.clip(edges[:-1], lo, hi)
+    b = np.clip(edges[1:], lo, hi)
+    return np.maximum(b - a, 0.0)
+
+
+def regrid_analysis(cache, beats, downbeat=0):
+    """Put a new beat grid into an existing analysis, without the audio.
+
+    The audio is not distributed with the source, so a grid measured from
+    the cached band envelopes (tools/showkit/grid.py) has to land in the
+    analysis some other way than mau5song.analyse.  The frame curves
+    (energy, onset, bands) do not depend on the grid and are kept as they
+    are.  What does: beats, bars, bpm, the per-bar levels, chroma and the
+    sections, and the shape labels.
+
+    Two of those cannot be measured again here: bar_energy needs the raw
+    samples (RMS and the sub-200 Hz share) and chroma needs a spectrogram.
+    Both are carried over from the old bars by time: a new bar takes the
+    level of the old bars it overlaps most, and the overlap-weighted mean
+    of their chroma.  That is exact for the same grid and close for a grid
+    moved by part of a bar.  A machine with the audio rebuilds them
+    properly (delete the .analysis.npz and run mau5show.py build).
+    The tempo and bar locks become NaN, as analyse gives with a .beats file.
+    """
+    z = np.load(cache)
+    d = {k: z[k] for k in z.files}
+    beats = np.asarray(beats, float)
+    bars = beats[downbeat::4]
+    if len(bars) < 4:
+        raise ValueError("%s: a grid needs at least four bars" % cache)
+    ob = np.asarray(d["bars"], float)
+    olv = np.asarray(d["levels"], int)
+    och = np.asarray(d["chroma"], np.float32)
+    obl = ob[1] - ob[0] if len(ob) > 1 else 2.0
+    # levels has one value per bar but the last (bar_energy reads bar to
+    # next bar); chroma one per bar, the last running one bar length on.
+    lv_edges = ob[:len(olv) + 1]
+    ch_edges = np.append(ob, ob[-1] + obl)[:len(och) + 1]
+    levels = []
+    for i in range(len(bars) - 1):
+        w = _overlap(bars[i], bars[i + 1], lv_edges)
+        if w.sum() > 0:
+            tot = np.bincount(olv[:len(w)], weights=w, minlength=4)
+            levels.append(int(np.argmax(tot)))
+        else:
+            mid = 0.5 * (bars[i] + bars[i + 1])
+            j = int(np.clip(np.searchsorted(lv_edges, mid) - 1, 0, len(olv) - 1))
+            levels.append(int(olv[j]))
+    levels = np.array(levels, int)
+    nbl = bars[1] - bars[0]
+    chroma = []
+    for i in range(len(bars)):
+        hi = bars[i + 1] if i + 1 < len(bars) else bars[i] + nbl
+        w = _overlap(bars[i], hi, ch_edges)
+        if w.sum() > 0:
+            v = (och[:len(w)] * w[:, None]).sum(0)
+            chroma.append((v / max(v.sum(), 1e-9)).astype(np.float32))
+        else:
+            chroma.append(np.zeros(12, np.float32))
+    d["beats"], d["bars"] = beats, bars
+    d["bpm"] = np.array(60.0 / float(np.median(np.diff(beats))))
+    d["levels"] = levels
+    d["chroma"] = np.array(chroma, np.float32)
+    d["sections"] = np.array(mau5song.split_long(mau5song.sections(levels)), int)
+    d["lock"] = np.array(float("nan"))
+    d["bar_lock"] = np.array(float("nan"))
+    m = Music.__new__(Music)
+    m.fps, m.duration = int(d["fps"]), float(d["duration"])
+    m.energy, m.bars = d["energy"], bars
+    d["shape"] = np.array(mau5song.shape_of(m._bar_levels()), dtype="U6")
+    np.savez_compressed(cache, **d)
+    return d
+
+
 _HELMET = None
 
 

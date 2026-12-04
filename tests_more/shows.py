@@ -615,6 +615,36 @@ def t_live_audio_wiring_and_bands():
         ok(e[-1] <= 511, "bands %s run past the spectrum" % k)
 
 
+
+def t_regrid_without_audio():
+    """grid.py write with no MP3 here rebuilds the analysis from its cache
+    (mau5show.regrid_analysis).  Fed the grid it was built on, it must give
+    back the same analysis; moved by a whole bar, the per-bar fields move
+    with it."""
+    import mau5show, mau5fx
+    base = "Porter Robinson - Sad Machine"
+    src = os.path.join(HERE, "shows", base + ".analysis.npz")
+    bfile = os.path.join(HERE, "shows", "scenes", base + ".beats")
+    if not (os.path.exists(src) and os.path.exists(bfile)):
+        note("regrid: %s not here, skipped" % base)
+        return
+    a = np.load(src)
+    a = {k: a[k] for k in a.files}
+    beats = mau5fx.Beats.from_file(bfile).times
+    with tempfile.TemporaryDirectory() as td:
+        tmp = os.path.join(td, "t.npz")
+        shutil.copy(src, tmp)
+        b = mau5show.regrid_analysis(tmp, beats)
+        for k in ("beats", "bars", "levels", "sections", "energy", "onset", "b_bass_p"):
+            ok(np.array_equal(a[k], b[k]), "regrid changed %s" % k)
+        ok(np.allclose(a["chroma"], b["chroma"], atol=1e-6), "regrid changed chroma")
+        eq(list(a["shape"]), list(b["shape"]))
+        shutil.copy(src, tmp)
+        c = mau5show.regrid_analysis(tmp, beats[4:])
+        ok(np.array_equal(c["levels"], a["levels"][1:len(c["levels"]) + 1]), "levels did not follow the bars")
+        ok(c["lock"] != c["lock"], "a hand grid has no tempo lock")
+
+
 NEW = [t_pulse_survives_phone_frame_rate,
        t_pulse_spends_no_more_than_before,
        t_accent_lands_every_downbeat_with_the_same_light,
@@ -624,7 +654,8 @@ NEW = [t_pulse_survives_phone_frame_rate,
        t_bar_shapes_use_the_whole_bar,
        t_changed_track_is_analysed_again,
        t_decoded_audio_follows_the_track,
-       t_live_audio_wiring_and_bands]
+       t_live_audio_wiring_and_bands,
+       t_regrid_without_audio]
 
 
 def _group():
