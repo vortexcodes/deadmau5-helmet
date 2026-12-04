@@ -1,0 +1,316 @@
+{
+ "track": "ODESZA - Say My Name.mp3",
+ "fps": 40,
+ "duration": 262.96,
+ "bpm": 115.01,
+ "beats": 504,
+ "analysis": "ODESZA - Say My Name.analysis.npz",
+ "fade": 0.45,
+ "accent": true,
+ "pulse": 0.4,
+ "lock": true,
+ "cues": [
+  {
+   "start": 0.099,
+   "end": 41.836,
+   "preset": "comet",
+   "params": {
+    "period": 4.174,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 0,
+   "shape": "build",
+   "gain": 1.147
+  },
+  {
+   "start": 41.836,
+   "end": 58.53,
+   "preset": "wipe",
+   "params": {
+    "period": 1.043,
+    "a": [
+     0,
+     180,
+     255
+    ],
+    "b": [
+     120,
+     0,
+     255
+    ]
+   },
+   "level": 2,
+   "shape": "build",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.412
+  },
+  {
+   "start": 58.53,
+   "end": 75.225,
+   "preset": "chase",
+   "params": {
+    "period": 2.2,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 1.534
+  },
+  {
+   "start": 75.225,
+   "end": 91.92,
+   "preset": "matrix",
+   "params": {
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 1.124
+  },
+  {
+   "start": 91.92,
+   "end": 100.267,
+   "preset": "scanner",
+   "params": {
+    "bounce": false,
+    "period": 2.087,
+    "color": [
+     255,
+     0,
+     120
+    ]
+   },
+   "level": 1,
+   "shape": "build",
+   "gain": 1.832
+  },
+  {
+   "start": 100.267,
+   "end": 116.962,
+   "preset": "gradient",
+   "params": {
+    "period": 4.174,
+    "a": [
+     255,
+     0,
+     120
+    ],
+    "b": [
+     255,
+     200,
+     0
+    ]
+   },
+   "level": 1,
+   "shape": "fall",
+   "gain": 0.2
+  },
+  {
+   "start": 116.962,
+   "end": 133.656,
+   "preset": "comet",
+   "params": {
+    "period": 4.0,
+    "color": [
+     0,
+     255,
+     140
+    ]
+   },
+   "level": 1,
+   "shape": "build",
+   "gain": 1.525
+  },
+  {
+   "start": 133.656,
+   "end": 142.004,
+   "preset": "wipe",
+   "params": {
+    "period": 2.087,
+    "a": [
+     255,
+     255,
+     255
+    ],
+    "b": [
+     0,
+     200,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "build",
+   "gain": 0.2
+  },
+  {
+   "start": 142.004,
+   "end": 158.698,
+   "preset": "chase",
+   "params": {
+    "period": 2.2,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "build",
+   "gain": 0.872
+  },
+  {
+   "start": 158.698,
+   "end": 175.393,
+   "preset": "earspin",
+   "params": {
+    "period": 2.4,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 1.628
+  },
+  {
+   "start": 175.393,
+   "end": 183.74,
+   "preset": "matrix",
+   "params": {
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 1.658
+  },
+  {
+   "start": 183.74,
+   "end": 200.435,
+   "preset": "ripple",
+   "params": {
+    "period": 8.347,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 0,
+   "shape": "fall",
+   "gain": 5.0
+  },
+  {
+   "start": 200.435,
+   "end": 217.13,
+   "preset": "comet",
+   "params": {
+    "period": 1.6,
+    "color": [
+     255,
+     0,
+     120
+    ]
+   },
+   "level": 2,
+   "shape": "build",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.406
+  },
+  {
+   "start": 217.13,
+   "end": 233.824,
+   "preset": "rainbow",
+   "params": {
+    "period": 6.0
+   },
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      255,
+      200,
+      0
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.406
+  },
+  {
+   "start": 233.824,
+   "end": 260.953,
+   "preset": "gradient",
+   "params": {
+    "period": 14.0,
+    "a": [
+     0,
+     255,
+     140
+    ],
+    "b": [
+     0,
+     90,
+     255
+    ]
+   },
+   "level": 0,
+   "shape": "fall",
+   "gain": 0.2
+  }
+ ],
+ "meta": {
+  "spotify_id": "spotify:track:1LeItUMezKA1HdCHxYICed",
+  "title": "Say My Name",
+  "artists": [
+   "ODESZA"
+  ],
+  "artist": "ODESZA",
+  "album": "In Return",
+  "art": "https://i.scdn.co/image/ab67616d0000b273dbd801e562b7a9474ce8bae2",
+  "learned": "2026-12-04T00:27:43",
+  "align_s": 0.4801,
+  "how": "tapcap"
+ }
+}

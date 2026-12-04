@@ -1,0 +1,214 @@
+{
+ "track": "Aloboi - Train's Coming.mp3",
+ "fps": 40,
+ "duration": 101.65,
+ "bpm": 170.01,
+ "beats": 288,
+ "analysis": "Aloboi - Train's Coming.analysis.npz",
+ "fade": 0.45,
+ "accent": true,
+ "pulse": 0.4,
+ "lock": true,
+ "cues": [
+  {
+   "start": 0.204,
+   "end": 22.791,
+   "preset": "eyes",
+   "params": {
+    "period": 5.647,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 0,
+   "shape": "steady",
+   "gain": 2.377
+  },
+  {
+   "start": 22.791,
+   "end": 34.085,
+   "preset": "blades",
+   "params": {
+    "period": 1.412,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 0,
+   "shape": "drop",
+   "overlay": {
+    "preset": "tubepulse",
+    "params": {
+     "color": [
+      255,
+      150,
+      0
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.688
+  },
+  {
+   "start": 34.085,
+   "end": 45.378,
+   "preset": "beatpulse",
+   "params": {
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 2,
+   "shape": "drop",
+   "overlay": {
+    "preset": "tubepulse",
+    "params": {
+     "color": [
+      120,
+      0,
+      255
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.772
+  },
+  {
+   "start": 45.378,
+   "end": 56.672,
+   "preset": "lightning",
+   "params": {
+    "every": 0.8,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 2,
+   "shape": "drop",
+   "overlay": {
+    "preset": "tubepulse",
+    "params": {
+     "color": [
+      120,
+      0,
+      255
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 2.535
+  },
+  {
+   "start": 56.672,
+   "end": 67.965,
+   "preset": "comet",
+   "params": {
+    "period": 1.6,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      120,
+      0,
+      255
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.73
+  },
+  {
+   "start": 67.965,
+   "end": 73.612,
+   "preset": "eq",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.103
+  },
+  {
+   "start": 73.612,
+   "end": 84.906,
+   "preset": "ripple",
+   "params": {
+    "period": 2.823,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "fall",
+   "gain": 2.272
+  },
+  {
+   "start": 84.906,
+   "end": 100.435,
+   "preset": "breathe",
+   "params": {
+    "period": 2.823,
+    "color": [
+     255,
+     0,
+     120
+    ]
+   },
+   "level": 1,
+   "shape": "fall",
+   "gain": 0.378
+  }
+ ],
+ "meta": {
+  "spotify_id": "spotify:track:1Amy3FXeLtBktHpRzWNkHo",
+  "title": "Train's Coming",
+  "artists": [
+   "Aloboi"
+  ],
+  "artist": "Aloboi",
+  "album": "Just DnB Flips (Give Me More)",
+  "art": "https://i.scdn.co/image/ab67616d0000b273d04a6a7ff695e891d3292391",
+  "learned": "2026-12-04T00:19:38",
+  "align_s": 0.6377,
+  "how": "tapcap"
+ }
+}

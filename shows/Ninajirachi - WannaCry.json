@@ -1,0 +1,405 @@
+{
+ "track": "Ninajirachi - WannaCry.mp3",
+ "fps": 40,
+ "duration": 219.37,
+ "bpm": 135.93,
+ "beats": 497,
+ "analysis": "Ninajirachi - WannaCry.analysis.npz",
+ "fade": 0.45,
+ "accent": true,
+ "pulse": 0.4,
+ "lock": true,
+ "cues": [
+  {
+   "start": 0.233,
+   "end": 7.295,
+   "preset": "matrix",
+   "params": {
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 3,
+   "shape": "build",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 2.077
+  },
+  {
+   "start": 7.295,
+   "end": 14.358,
+   "preset": "wipe",
+   "params": {
+    "period": 0.441,
+    "a": [
+     255,
+     40,
+     0
+    ],
+    "b": [
+     255,
+     150,
+     0
+    ]
+   },
+   "level": 3,
+   "shape": "build",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.645
+  },
+  {
+   "start": 14.358,
+   "end": 21.421,
+   "preset": "rainbow",
+   "params": {
+    "period": 2.5
+   },
+   "level": 3,
+   "shape": "steady",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      255,
+      150,
+      0
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.591
+  },
+  {
+   "start": 21.421,
+   "end": 28.483,
+   "preset": "police",
+   "params": {
+    "hz": 9.062
+   },
+   "level": 3,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.3
+  },
+  {
+   "start": 28.483,
+   "end": 35.546,
+   "preset": "gradient",
+   "params": {
+    "period": 0.883,
+    "a": [
+     255,
+     40,
+     0
+    ],
+    "b": [
+     255,
+     150,
+     0
+    ]
+   },
+   "level": 3,
+   "shape": "fall",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      255,
+      150,
+      0
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.515
+  },
+  {
+   "start": 35.546,
+   "end": 49.671,
+   "preset": "eq",
+   "params": {},
+   "level": 2,
+   "shape": "drop",
+   "overlay": {
+    "preset": "beatpulse",
+    "params": {
+     "floor": 0.0,
+     "color": [
+      120,
+      0,
+      255
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.993
+  },
+  {
+   "start": 49.671,
+   "end": 77.921,
+   "preset": "matrix",
+   "params": {
+    "color": [
+     255,
+     0,
+     120
+    ]
+   },
+   "level": 0,
+   "shape": "build",
+   "gain": 0.729
+  },
+  {
+   "start": 77.921,
+   "end": 106.172,
+   "preset": "beatpulse",
+   "params": {
+    "color": [
+     0,
+     255,
+     140
+    ]
+   },
+   "level": 0,
+   "shape": "drop",
+   "overlay": {
+    "preset": "tubepulse",
+    "params": {
+     "color": [
+      0,
+      90,
+      255
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.276
+  },
+  {
+   "start": 106.172,
+   "end": 113.234,
+   "preset": "twinkle",
+   "params": {
+    "period": 7.063,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 0,
+   "shape": "steady",
+   "gain": 0.656
+  },
+  {
+   "start": 113.234,
+   "end": 127.36,
+   "preset": "breathe",
+   "params": {
+    "period": 3.531,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 1,
+   "shape": "fall",
+   "gain": 0.481
+  },
+  {
+   "start": 127.36,
+   "end": 134.422,
+   "preset": "wipe",
+   "params": {
+    "period": 3.531,
+    "a": [
+     0,
+     180,
+     255
+    ],
+    "b": [
+     120,
+     0,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.251
+  },
+  {
+   "start": 134.422,
+   "end": 155.61,
+   "preset": "gradient",
+   "params": {
+    "period": 14.0,
+    "a": [
+     0,
+     180,
+     255
+    ],
+    "b": [
+     120,
+     0,
+     255
+    ]
+   },
+   "level": 0,
+   "shape": "steady",
+   "gain": 0.2
+  },
+  {
+   "start": 155.61,
+   "end": 169.735,
+   "preset": "eq",
+   "params": {},
+   "level": 2,
+   "shape": "drop",
+   "overlay": {
+    "preset": "tubepulse",
+    "params": {
+     "color": [
+      255,
+      200,
+      0
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.205
+  },
+  {
+   "start": 169.735,
+   "end": 183.86,
+   "preset": "tubepulse",
+   "params": {
+    "period": 3.531,
+    "color": [
+     0,
+     255,
+     140
+    ]
+   },
+   "level": 1,
+   "shape": "fall",
+   "gain": 0.825
+  },
+  {
+   "start": 183.86,
+   "end": 197.986,
+   "preset": "lightning",
+   "params": {
+    "every": 0.8,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "drop",
+   "overlay": {
+    "preset": "beatpulse",
+    "params": {
+     "floor": 0.0,
+     "color": [
+      0,
+      200,
+      255
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.701
+  },
+  {
+   "start": 197.986,
+   "end": 212.111,
+   "preset": "spiral",
+   "params": {
+    "period": 6.0
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.251
+  },
+  {
+   "start": 212.111,
+   "end": 219.174,
+   "preset": "comet",
+   "params": {
+    "period": 1.766,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "build",
+   "gain": 0.786
+  }
+ ],
+ "meta": {
+  "spotify_id": "spotify:track:7JW8FRWVCOQDs40IjEXdPi",
+  "title": "WannaCry",
+  "artists": [
+   "Ninajirachi"
+  ],
+  "artist": "Ninajirachi",
+  "album": "WannaCry",
+  "art": "https://i.scdn.co/image/ab67616d0000b273a4cd3b67b8747f787068b366",
+  "learned": "2026-12-04T00:23:19",
+  "align_s": 0.6318,
+  "how": "tapcap"
+ }
+}

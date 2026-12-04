@@ -1,0 +1,328 @@
+{
+ "track": "CAMELPHAT - Cola.mp3",
+ "fps": 40,
+ "duration": 223.87,
+ "bpm": 122.0,
+ "beats": 455,
+ "analysis": "CAMELPHAT - Cola.analysis.npz",
+ "fade": 0.45,
+ "accent": true,
+ "pulse": 0.4,
+ "lock": true,
+ "cues": [
+  {
+   "start": 0.481,
+   "end": 39.826,
+   "preset": "twinkle",
+   "params": {
+    "period": 7.869,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 0,
+   "shape": "steady",
+   "gain": 0.656
+  },
+  {
+   "start": 39.826,
+   "end": 55.564,
+   "preset": "vu",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.687
+  },
+  {
+   "start": 55.564,
+   "end": 63.433,
+   "preset": "fire",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.506
+  },
+  {
+   "start": 63.433,
+   "end": 79.171,
+   "preset": "wipe",
+   "params": {
+    "period": 3.934,
+    "a": [
+     0,
+     255,
+     140
+    ],
+    "b": [
+     0,
+     90,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.273
+  },
+  {
+   "start": 79.171,
+   "end": 94.909,
+   "preset": "chase",
+   "params": {
+    "period": 2.2,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.88
+  },
+  {
+   "start": 94.909,
+   "end": 110.647,
+   "preset": "comet",
+   "params": {
+    "period": 4.0,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.786
+  },
+  {
+   "start": 110.647,
+   "end": 126.385,
+   "preset": "blades",
+   "params": {
+    "period": 1.967,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 1,
+   "shape": "drop",
+   "overlay": {
+    "preset": "tubepulse",
+    "params": {
+     "color": [
+      255,
+      150,
+      0
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.079
+  },
+  {
+   "start": 126.385,
+   "end": 142.123,
+   "preset": "split",
+   "params": {
+    "shell": "plasma",
+    "ears": "chase"
+   },
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      255,
+      150,
+      0
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.537
+  },
+  {
+   "start": 142.123,
+   "end": 157.861,
+   "preset": "vu",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.687
+  },
+  {
+   "start": 157.861,
+   "end": 173.599,
+   "preset": "scanner",
+   "params": {
+    "bounce": false,
+    "period": 0.984,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 2,
+   "shape": "build",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.401
+  },
+  {
+   "start": 173.599,
+   "end": 189.337,
+   "preset": "lightning",
+   "params": {
+    "every": 0.8,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 2,
+   "shape": "drop",
+   "overlay": {
+    "preset": "tubepulse",
+    "params": {
+     "color": [
+      120,
+      0,
+      255
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 2.342
+  },
+  {
+   "start": 189.337,
+   "end": 205.075,
+   "preset": "police",
+   "params": {
+    "hz": 4.067
+   },
+   "level": 2,
+   "shape": "drop",
+   "overlay": {
+    "preset": "tubepulse",
+    "params": {
+     "color": [
+      255,
+      200,
+      0
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.217
+  },
+  {
+   "start": 205.075,
+   "end": 222.78,
+   "preset": "gradient",
+   "params": {
+    "period": 1.967,
+    "a": [
+     0,
+     255,
+     140
+    ],
+    "b": [
+     0,
+     90,
+     255
+    ]
+   },
+   "level": 2,
+   "shape": "fall",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      0,
+      90,
+      255
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.34
+  }
+ ],
+ "meta": {
+  "spotify_id": "spotify:track:0aL5jEWqfIwNDB3tdzyzH4",
+  "title": "Cola",
+  "artists": [
+   "CAMELPHAT"
+  ],
+  "artist": "CAMELPHAT",
+  "album": "Cola",
+  "art": "https://i.scdn.co/image/ab67616d0000b273fd6dd905ddb6816ec0f1ee75",
+  "learned": "2026-12-04T00:34:20",
+  "align_s": 0.1495,
+  "how": "tapcap"
+ }
+}

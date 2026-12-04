@@ -54,3 +54,7 @@ data/web/
 
 # agent worktrees
 .claude/worktrees/
+
+# mau5home: the Spotify sign-in, learned shows (a listening history), play
+# counts and settings.  Personal, and a refresh token is a credential.
+data/home/

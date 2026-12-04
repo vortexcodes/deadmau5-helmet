@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>mau5head · home</title>
+<style>
+:root{
+  --bg:#07070b; --panel:#101018; --panel2:#151520; --line:#23232f; --text:#e9e9f1;
+  --dim:#8a8aa0; --accent:#ff2a6d; --accent2:#05d9e8; --ok:#3ddc84; --warn:#ffb020; --bad:#ff4d4d;
+  --custom:#c86bff; --auto:#05d9e8; --none:#555566;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+button,select,input{font:inherit;color:inherit}
+header{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line)}
+header h1{font-size:16px;margin:0;letter-spacing:.04em;font-weight:650}
+header h1 span{color:var(--accent)}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);font-size:12px;color:var(--dim);white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--none)}
+.dot.ok{background:var(--ok)} .dot.warn{background:var(--warn)} .dot.bad{background:var(--bad)}
+.grow{flex:1}
+nav{display:flex;gap:4px}
+nav button{background:none;border:0;padding:6px 12px;border-radius:8px;color:var(--dim);cursor:pointer}
+nav button.on{background:var(--panel2);color:var(--text)}
+main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;padding:16px 20px;max-width:1280px;margin:0 auto}
+@media (max-width:900px){main{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin:0 0 12px;font-weight:600}
+.now{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center}
+.art{width:96px;height:96px;border-radius:10px;background:var(--panel2) center/cover no-repeat;border:1px solid var(--line)}
+.title{font-size:20px;font-weight:650;line-height:1.2;overflow:hidden;text-overflow:ellipsis}
+.artist{color:var(--dim);margin-top:2px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tier{font-size:11px;font-weight:650;padding:2px 8px;border-radius:6px;text-transform:uppercase;letter-spacing:.06em}
+.tier.custom{background:color-mix(in srgb,var(--custom) 22%,transparent);color:var(--custom)}
+.tier.auto{background:color-mix(in srgb,var(--auto) 18%,transparent);color:var(--auto)}
+.tier.none{background:var(--panel2);color:var(--dim)}
+.bar{height:4px;background:var(--panel2);border-radius:4px;margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.times{display:flex;justify-content:space-between;color:var(--dim);font-size:12px;margin-top:4px;font-variant-numeric:tabular-nums}
+#prevwrap{position:relative;aspect-ratio:1.45;background:#06060a;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+#prev{position:absolute;inset:0;margin:auto}
+.prevnote{position:absolute;left:12px;bottom:10px;font-size:12px;color:var(--dim)}
+.row{display:flex;align-items:center;gap:10px;margin:10px 0}
+.row label{min-width:120px;color:var(--dim)}
+.seg{display:inline-flex;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:3px}
+.seg button{border:0;background:none;padding:6px 14px;border-radius:7px;cursor:pointer;color:var(--dim)}
+.seg button.on{background:var(--accent);color:#fff}
+input[type=range]{flex:1;accent-color:var(--accent)}
+.btn{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+.btn:hover{border-color:#3a3a4a}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.nudge{display:flex;align-items:center;gap:6px;margin-top:12px;color:var(--dim);font-size:12px}
+.nudge .btn{padding:3px 9px;font-size:12px}
+.presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px}
+.presets button{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 4px;cursor:pointer;font-size:12px}
+.presets button.on{border-color:var(--accent);color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.stat{background:var(--panel2);border-radius:10px;padding:10px}
+.stat b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.stat span{color:var(--dim);font-size:12px}
+.cov{height:8px;display:flex;border-radius:6px;overflow:hidden;background:var(--panel2);margin-bottom:14px}
+.cov i{display:block;height:100%}
+table{width:100%;border-collapse:collapse}
+td{padding:6px 6px;border-top:1px solid var(--line);vertical-align:middle}
+td.n{color:var(--dim);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+td img{width:32px;height:32px;border-radius:4px;display:block;background:var(--panel2)}
+.small{font-size:12px;color:var(--dim)}
+.log{font:12px ui-monospace,Menlo,monospace;color:var(--dim);max-height:220px;overflow:auto;white-space:pre-wrap}
+.warnbox{background:color-mix(in srgb,var(--warn) 12%,transparent);border:1px solid color-mix(in srgb,var(--warn) 40%,transparent);color:var(--warn);border-radius:10px;padding:10px 12px;margin-bottom:12px;font-size:13px}
+.hidden{display:none!important}
+.therm{flex:1;height:6px;background:var(--panel2);border-radius:4px;overflow:hidden}
+.therm i{display:block;height:100%;background:var(--warn)}
+.filters{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}
+.filters input{flex:1;min-width:140px;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+.full{grid-column:1/-1}
+</style>
+</head>
+<body>
+<header>
+  <h1>mau5<span>head</span> · home</h1>
+  <span class="pill" id="helmetPill"><i class="dot" id="helmetDot"></i><span id="helmetTxt">…</span></span>
+  <span class="pill" id="powerPill">– W</span>
+  <span class="grow"></span>
+  <nav><button data-tab="live" class="on">Live</button><button data-tab="library">Library</button></nav>
+</header>
+
+<main id="tab-live">
+  <section class="card">
+    <h2>Now playing</h2>
+    <div id="yieldBox" class="warnbox hidden"></div>
+    <div class="now">
+      <div class="art" id="art"></div>
+      <div style="min-width:0">
+        <div class="title" id="title">Nothing playing</div>
+        <div class="artist" id="artist">Play something on Spotify</div>
+        <div class="meta" id="meta"></div>
+      </div>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="times"><span id="tpos">0:00</span><span id="tdur">0:00</span></div>
+    <div class="nudge" id="nudgeRow">
+      Lights vs music <button class="btn" data-n="-50">−50 ms</button><button class="btn" data-n="-10">−10</button>
+      <b id="offset" style="min-width:56px;text-align:center;color:var(--text)">0 ms</b>
+      <button class="btn" data-n="10">+10</button><button class="btn" data-n="50">+50 ms</button>
+      <span class="small">saved for this song</span>
+    </div>
+    <div class="small" id="learnNote" style="margin-top:10px"></div>
+  </section>
+
+  <section class="card">
+    <h2>Helmet</h2>
+    <div id="prevwrap"><canvas id="prev"></canvas><div class="prevnote" id="prevNote"></div></div>
+    <div class="row" style="margin-top:12px"><label>Heat budget</label><div class="therm"><i id="therm"></i></div><span class="small" id="thermTxt"></span></div>
+  </section>
+
+  <section class="card">
+    <h2>Control</h2>
+    <div class="row"><label>Mode</label>
+      <div class="seg" id="modeSeg"><button data-v="auto">Follow music</button><button data-v="manual">Manual</button><button data-v="off">Off</button></div>
+    </div>
+    <div class="row"><label>Brightness</label><input type="range" id="bri" min="5" max="100"><span id="briTxt" class="small" style="min-width:36px"></span></div>
+    <div class="row"><label>With no music</label>
+      <div class="seg" id="idleSeg"><button data-v="standby">Standby glow</button><button data-v="off">Off</button></div>
+    </div>
+    <div class="row"><label>Song with no show</label>
+      <div class="seg" id="unkSeg"><button data-v="groove">Groove</button><button data-v="idle">Standby</button></div>
+    </div>
+    <div class="row"><label>Learn new songs</label>
+      <div class="seg" id="learnSeg"><button data-v="1">On</button><button data-v="0">Off</button></div>
+      <span class="small">when played on this Mac from the start</span>
+    </div>
+    <div class="row"><label>Speaker delay</label>
+      <span class="small">this Mac</span><input type="number" id="latMac" step="10" style="width:70px;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:4px 6px"> <span class="small">ms · other devices</span>
+      <input type="number" id="latWeb" step="10" style="width:70px;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:4px 6px"> <span class="small">ms</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Presets <span class="small" style="text-transform:none;letter-spacing:0">· picking one switches to manual</span></h2>
+    <div class="presets" id="presets"></div>
+  </section>
+
+  <section class="card full">
+    <h2>Activity</h2>
+    <div class="log" id="log"></div>
+    <div class="small" id="sources" style="margin-top:10px"></div>
+  </section>
+</main>
+
+<main id="tab-library" class="hidden">
+  <section class="card full">
+    <h2>Learn queue</h2>
+    <div class="small" style="margin-bottom:10px">Plays the songs that have no show yet in Spotify on this Mac, muted, one after another, most-played first, so each gets an analysis and an automatic show (and becomes ready for a hand-made one). The helmet rests on standby meanwhile. Pausing, skipping or playing something yourself stops it and gives Spotify back.</div>
+    <div class="row"><button class="btn primary" id="qStart">Start learning</button><button class="btn" id="qStop">Stop</button>
+      <span id="qState" class="small"></span></div>
+    <div class="small" id="qRecent" style="white-space:pre-wrap"></div>
+  </section>
+  <section class="card full">
+    <h2 id="listTitle">Liked Songs</h2>
+    <div class="filters"><div class="seg" id="listSeg"></div><span class="small" id="listFetched"></span></div>
+    <div id="likedWarn" class="warnbox hidden"></div>
+    <div class="stats">
+      <div class="stat"><b id="sTotal">–</b><span>songs</span></div>
+      <div class="stat"><b id="sCustom" style="color:var(--custom)">–</b><span>custom show</span></div>
+      <div class="stat"><b id="sAuto" style="color:var(--auto)">–</b><span>auto show</span></div>
+      <div class="stat"><b id="sNone">–</b><span>not learned yet</span></div>
+    </div>
+    <div class="cov"><i id="cCustom" style="background:var(--custom)"></i><i id="cAuto" style="background:var(--auto)"></i></div>
+    <div class="filters">
+      <div class="seg" id="libSeg"><button data-v="all" class="on">All</button><button data-v="custom">Custom</button><button data-v="auto">Auto</button><button data-v="none">No show</button><button data-v="other">Not liked</button></div>
+      <input id="q" placeholder="Search">
+      <button class="btn" id="fetchLiked">Fetch from Spotify</button>
+      <button class="btn" id="rescan">Rescan shows</button>
+    </div>
+    <table id="libTable"></table>
+  </section>
+  <section class="card full">
+    <h2>Played a lot: next for a hand-made show</h2>
+    <div class="small" style="margin-bottom:8px">Ranked by how much you play them: Spotify's most-played lists (last month, six months, year) plus full plays counted here. A song qualifies with five full plays or a top-25 spot. "No show" ones need one play on this Mac from the start first, so there is an analysis to choreograph against.</div>
+    <table id="candTable"></table>
+  </section>
+</main>
+
+<script>
+let S = null, LAY = null, LIB = null, libFilter = 'all', libList = 'liked';
+const $ = id => document.getElementById(id);
+const mmss = t => { t = Math.max(0, t||0); return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'); };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+async function post(path, body){
+  const r = await fetch(path, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body||{})});
+  const j = await r.json().catch(()=>({}));
+  if(!r.ok) alert(j.error || ('failed: '+r.status));
+  refresh();
+  return j;
+}
+function seg(id, value, onpick){
+  const el = $(id);
+  for(const b of el.querySelectorAll('button')){
+    b.classList.toggle('on', b.dataset.v === String(value));
+    b.onclick = () => { b.blur(); onpick(b.dataset.v); };
+  }
+}
+
+// ---- tabs
+for(const b of document.querySelectorAll('nav button')) b.onclick = () => {
+  for(const o of document.querySelectorAll('nav button')) o.classList.toggle('on', o===b);
+  $('tab-live').classList.toggle('hidden', b.dataset.tab!=='live');
+  $('tab-library').classList.toggle('hidden', b.dataset.tab!=='library');
+  if(b.dataset.tab==='library') loadLibrary();
+  else sizePreview();
+};
+
+// ---- state
+let briBusy = false, lastPresets = '';
+function draw(){
+  if(!S) return;
+  const h = S.helmet, set = S.settings;
+  let dot = 'ok', txt = 'helmet live';
+  if(h.simulated){ dot = 'warn'; txt = 'no helmet (preview only)'; }
+  else if(S.yielding){ dot = 'warn'; txt = 'phone has the helmet'; }
+  else if(!h.ok){ dot = 'bad'; txt = 'helmet unreachable'; }
+  else if(S.mode === 'off' || S.look === 'off'){ dot = ''; txt = 'helmet off'; }
+  else if(S.look === 'idle'){ txt = 'standby glow'; }
+  $('helmetDot').className = 'dot '+dot; $('helmetTxt').textContent = txt;
+  $('powerPill').textContent = (h.watts!=null ? h.watts.toFixed(1)+' W' : '– W') + (h.governor ? ' · limited' : '');
+  const th = h.thermal;
+  if(th){ $('therm').style.width = (th.full_pct||0)+'%';
+    $('thermTxt').textContent = th.full_pct > 1 ? (th.full_pct.toFixed(0)+'% used · '+th.allowance_w.toFixed(1)+' W allowed') : 'full headroom'; }
+  $('yieldBox').classList.toggle('hidden', !S.yielding);
+  if(S.yielding) $('yieldBox').textContent = 'A phone ('+S.yielding+') is streaming to the helmet, so the Mac is staying out of the way. It takes over again when the phone stops.';
+
+  const r = S.reading, tr = S.track || (r && r.track);
+  if(tr){
+    $('title').textContent = tr.title; $('artist').textContent = (tr.artists||[]).join(', ');
+    $('art').style.backgroundImage = tr.art ? 'url("'+tr.art+'")' : '';
+    const dur = tr.duration || 0, pos = r ? r.position : 0;
+    $('prog').style.width = dur ? Math.min(100, 100*pos/dur)+'%' : '0';
+    $('tpos').textContent = mmss(pos); $('tdur').textContent = mmss(dur);
+    const tier = S.show ? S.show.tier : 'none';
+    let m = '<span class="tier '+tier+'">'+(tier==='none'?'no show':tier+' show')+'</span>';
+    if(r) m += '<span class="pill">'+esc(r.playing?'▶':'❚❚')+' '+esc(r.device || r.source)+'</span>';
+    if(S.show && S.show.bpm) m += '<span class="pill">'+S.show.bpm.toFixed(1)+' bpm</span>';
+    if(S.plays) m += '<span class="pill">'+S.plays+' plays</span>';
+    $('meta').innerHTML = m;
+  }else{
+    $('title').textContent = 'Nothing playing'; $('artist').textContent = 'Play something on Spotify';
+    $('art').style.backgroundImage = ''; $('meta').innerHTML = ''; $('prog').style.width = '0';
+    $('tpos').textContent = $('tdur').textContent = '0:00';
+  }
+  $('nudgeRow').style.visibility = S.show ? 'visible' : 'hidden';
+  $('offset').textContent = (S.offset_ms>0?'+':'')+S.offset_ms+' ms';
+  const L = S.learning;
+  $('learnNote').textContent = L ? ('● recording '+L.track+' to learn it · '+mmss(L.seconds)) : (S.learn_note || '');
+  $('learnNote').style.color = L ? 'var(--accent)' : '';
+
+  const look = {show:'show', groove:'groove (no show for this song)', idle:'standby glow', off:'off', manual:'manual preset'}[S.look] || '';
+  $('prevNote').textContent = look + (S.ctl.cue ? ' · '+S.ctl.cue : '') + (S.ctl.mode==='preset' && S.ctl.preset ? ' · '+S.ctl.preset : '');
+
+  seg('modeSeg', S.mode, v => post('/api/settings', {mode:v}));
+  seg('idleSeg', set.idle, v => post('/api/settings', {idle:v}));
+  seg('unkSeg', set.unknown, v => post('/api/settings', {unknown:v}));
+  seg('learnSeg', set.learn ? '1' : '0', v => post('/api/settings', {learn: v==='1'}));
+  if(!briBusy){ $('bri').value = Math.round(set.brightness*100); }
+  $('briTxt').textContent = Math.round(set.brightness*100)+'%';
+  if(document.activeElement !== $('latMac')) $('latMac').value = set.latency_ms.mac;
+  if(document.activeElement !== $('latWeb')) $('latWeb').value = set.latency_ms.spotify;
+
+  const pk = S.presets.join(',');
+  if(pk !== lastPresets){
+    lastPresets = pk;
+    $('presets').innerHTML = S.presets.filter(p=>!['alignbar','stripid','countdown','sprite','text'].includes(p))
+      .map(p=>'<button data-p="'+p+'">'+p+'</button>').join('');
+    for(const b of $('presets').querySelectorAll('button')) b.onclick = () => post('/api/preset', {name:b.dataset.p});
+  }
+  for(const b of $('presets').querySelectorAll('button'))
+    b.classList.toggle('on', S.mode==='manual' && S.ctl.preset===b.dataset.p);
+
+  $('log').textContent = (S.events||[]).join('\n');
+  const Q = S.queue;
+  if(Q){
+    const run = Q.state === 'running';
+    $('qStart').textContent = Q.state==='stopped' ? 'Resume' : 'Start learning';
+    $('qStart').disabled = run; $('qStop').disabled = !run;
+    $('qState').textContent = run
+      ? ('learning '+(Q.head||'…')+' · '+Q.done+' learned · '+Q.left+' to go (~'+Math.round(Q.minutes_left/60*10)/10+' h)')
+      : (Q.state==='idle' ? 'not running' : Q.state+(Q.reason?': '+Q.reason:'')+' · '+Q.done+' learned, '+Q.failed+' failed');
+    $('qRecent').textContent = (Q.recent||[]).length ? 'Just learned: '+Q.recent.join(' · ') : '';
+    if(run) $('learnNote').textContent = '● learn queue: '+(Q.head||'')+' (muted) · '+Q.left+' to go';
+  }
+  const src = S.sources || {};
+  const parts = [];
+  if(src.mac) parts.push('Spotify on this Mac: ' + (src.mac.error ? '⚠ '+src.mac.error : (src.mac.reading ? 'connected' : 'idle')));
+  if(src.spotify) parts.push('Spotify account: ' + (!src.spotify.connected ? 'not signed in (python3 mau5nowplaying.py login --client-id …)' : src.spotify.error ? '⚠ '+src.spotify.error : 'signed in'));
+  $('sources').textContent = parts.join('  ·  ');
+}
+$('bri').oninput = () => { briBusy = true; $('briTxt').textContent = $('bri').value+'%'; };
+$('bri').onchange = () => { post('/api/settings', {brightness: $('bri').value/100}).finally(()=>briBusy=false); };
+$('latMac').onchange = () => post('/api/settings', {latency_ms:{mac: +$('latMac').value}});
+$('latWeb').onchange = () => post('/api/settings', {latency_ms:{spotify: +$('latWeb').value}});
+for(const b of document.querySelectorAll('[data-n]')) b.onclick = () => { b.blur(); post('/api/nudge', {ms: +b.dataset.n}); };
+
+async function refresh(){
+  try{ S = await (await fetch('/api/state', {cache:'no-store'})).json(); draw(); }catch(e){
+    $('helmetDot').className = 'dot bad'; $('helmetTxt').textContent = 'mau5home not running';
+  }
+}
+setInterval(refresh, 500);
+
+// ---- library
+async function loadLibrary(){
+  LIB = await (await fetch('/api/library?list='+encodeURIComponent(libList))).json();
+  drawLibrary();
+}
+function drawLibrary(){
+  if(!LIB) return;
+  const liked = LIB.rows.filter(r=>r.liked);
+  const c = {custom:0, auto:0, none:0};
+  for(const r of liked) c[r.tier]++;
+  $('sTotal').textContent = liked.length; $('sCustom').textContent = c.custom;
+  $('sAuto').textContent = c.auto; $('sNone').textContent = c.none;
+  const n = Math.max(liked.length, 1);
+  $('cCustom').style.width = (100*c.custom/n)+'%'; $('cAuto').style.width = (100*c.auto/n)+'%';
+  const ls = LIB.lists || [];
+  const names = {liked:'Liked', top_month:'Top · month', top_6mo:'Top · 6 months', top_year:'Top · year'};
+  const tabs = (ls.length ? ls : [{key:'liked', name:'Liked Songs'}]);
+  $('listSeg').innerHTML = tabs.map(l=>'<button data-v="'+esc(l.key)+'">'+esc(names[l.key] || l.name)+'</button>').join('');
+  seg('listSeg', libList, v => { libList = v; loadLibrary(); });
+  const cur = tabs.find(l=>l.key===libList);
+  $('listTitle').textContent = cur ? cur.name : 'Liked Songs';
+  $('listFetched').textContent = LIB.fetched ? 'fetched '+LIB.fetched.replace('T',' ').slice(0,16) : '';
+  let warn = '';
+  if(!LIB.signed_in) warn = 'Spotify is not signed in on this Mac yet. Run python3 mau5nowplaying.py login --client-id <id>, then press Fetch from Spotify.';
+  else if((LIB.missing_scopes||[]).length) warn = 'Spotify was signed in before top songs were added. Sign in again (python3 mau5nowplaying.py login --client-id <id>), then Fetch from Spotify.';
+  else if(!LIB.liked_fetched) warn = 'Not fetched yet: press Fetch from Spotify.';
+  else if(!ls.some(l=>l.key.startsWith('playlist_'))) warn = '';
+  $('likedWarn').classList.toggle('hidden', !warn);
+  $('likedWarn').textContent = warn;
+  seg('libSeg', libFilter, v => { libFilter = v; drawLibrary(); });
+  const q = $('q').value.trim().toLowerCase();
+  let rows = LIB.rows.filter(r => libFilter==='all' ? r.liked : libFilter==='other' ? !r.liked : (r.liked && r.tier===libFilter));
+  if(q) rows = rows.filter(r => (r.title+' '+(r.artists||[]).join(' ')).toLowerCase().includes(q));
+  const learnTxt = r => r.learn==='failed' ? 'not learned yet' : r.learn==='building' ? 'building…' : r.learn==='recording' ? 'recording…' : '';
+  $('libTable').innerHTML = rows.slice(0, 400).map(r =>
+    '<tr><td style="width:40px">'+(r.art?'<img loading="lazy" src="'+esc(r.art)+'">':'<img>')+'</td>'+
+    '<td><div>'+esc(r.title)+'</div><div class="small">'+esc((r.artists||[]).join(', '))+'</div></td>'+
+    '<td><span class="tier '+r.tier+'">'+(r.tier==='none'?'no show':r.tier)+'</span> <span class="small">'+learnTxt(r)+'</span></td>'+
+    '<td class="n">'+(r.rank?'#'+r.rank:'')+'</td><td class="n">'+(r.plays?r.plays+' plays':'')+'</td><td class="n">'+mmss(r.duration)+'</td></tr>').join('') +
+    (rows.length>400 ? '<tr><td colspan=5 class="small">… '+(rows.length-400)+' more, search to narrow</td></tr>' : '') +
+    (!rows.length ? '<tr><td class="small">Nothing here.</td></tr>' : '');
+  const cand = (S && S.candidates) || [];
+  $('candTable').innerHTML = cand.length ? cand.map(e =>
+    '<tr><td style="width:40px">'+(e.art?'<img loading="lazy" src="'+esc(e.art)+'">':'<img>')+'</td><td>'+esc(e.title)+' <span class="small">'+esc((e.artists||[]).join(', '))+'</span></td><td><span class="tier '+e.tier+'">'+(e.tier==='none'?'no show':e.tier)+'</span></td><td class="small">'+esc((e.why||[]).join(' · '))+'</td></tr>').join('')
+    : '<tr><td class="small">None yet.</td></tr>';
+}
+$('q').oninput = drawLibrary;
+$('fetchLiked').onclick = async () => {
+  const j = await post('/api/lists');
+  if(j.error) return;
+  $('fetchLiked').textContent = 'Fetching…';
+  const t = setInterval(async () => {
+    if(S && S.liked_job && !S.liked_job.running){
+      clearInterval(t); $('fetchLiked').textContent = 'Fetch from Spotify';
+      if(S.liked_job.error) alert(S.liked_job.error);
+      loadLibrary();
+    }else if(S && S.liked_job){ $('fetchLiked').textContent = 'Fetching '+(S.liked_job.step||'')+'… '+S.liked_job.n; }
+  }, 700);
+};
+$('rescan').onclick = async () => { await post('/api/rescan'); loadLibrary(); };
+$('qStart').onclick = () => { $('qStart').blur(); post('/api/learnqueue', {action:'start'}); };
+$('qStop').onclick = () => { $('qStop').blur(); post('/api/learnqueue', {action:'stop'}); };
+
+// ---- live preview (the painter from remote/control.html, trimmed)
+const pc = $('prev'), pctx = pc.getContext('2d');
+const oc = document.createElement('canvas'), octx = oc.getContext('2d');
+const pwrap = $('prevwrap');
+const GAMMA = new Uint8Array(256);
+for(let i=0;i<256;i++) GAMMA[i] = Math.round(255*Math.pow(i/255, 0.45));
+function sizePreview(){
+  if(!LAY) return;
+  const bw = pwrap.clientWidth, bh = pwrap.clientHeight;
+  if(bw < 8 || bh < 8) return;
+  const w = Math.min(bw, bh*LAY.aspect), h = w/LAY.aspect;
+  const dpr = Math.min(window.devicePixelRatio||1, 2);
+  pc.width = Math.round(w*dpr); pc.height = Math.round(h*dpr);
+  pc.style.width = w+'px'; pc.style.height = h+'px';
+}
+function paint(buf){
+  if(!LAY || pc.height < 4) return;
+  const W = pc.width, H = pc.height, dpr = W/(pc.clientWidth||1);
+  pctx.globalCompositeOperation = 'source-over';
+  pctx.fillStyle = '#06060a'; pctx.fillRect(0,0,W,H);
+  for(const p of LAY.parts){
+    const R = p.r*W*1.14, g = pctx.createRadialGradient(p.cx*W,p.cy*H,0,p.cx*W,p.cy*H,R);
+    g.addColorStop(0,'rgba(120,125,145,0.055)'); g.addColorStop(0.72,'rgba(120,125,145,0.035)'); g.addColorStop(1,'rgba(120,125,145,0)');
+    pctx.fillStyle = g; pctx.beginPath(); pctx.arc(p.cx*W,p.cy*H,R,0,6.2832); pctx.fill();
+  }
+  pctx.fillStyle = '#16161e';
+  for(let i=0;i<LAY.n;i++){ pctx.beginPath(); pctx.arc(LAY.x[i]*W,LAY.y[i]*H,Math.max(0.5,dpr*LAY.size[i]*LAY.face[i]),0,6.2832); pctx.fill(); }
+  const ow = Math.max(8,Math.round(W/8)), oh = Math.max(8,Math.round(H/8));
+  if(oc.width!==ow||oc.height!==oh){ oc.width=ow; oc.height=oh; }
+  octx.clearRect(0,0,ow,oh); octx.globalCompositeOperation = 'lighter';
+  const sx = ow/W, sy = oh/H;
+  for(let i=0;i<LAY.n;i++){
+    const r=GAMMA[buf[i*3]], g=GAMMA[buf[i*3+1]], b=GAMMA[buf[i*3+2]];
+    if(r+g+b<9) continue;
+    octx.fillStyle='rgb('+r+','+g+','+b+')'; octx.globalAlpha=LAY.bloom[i];
+    octx.beginPath(); octx.arc(LAY.x[i]*W*sx,LAY.y[i]*H*sy,Math.max(0.9,dpr*LAY.size[i]*2.4*sx),0,6.2832); octx.fill();
+  }
+  octx.globalAlpha=1; pctx.globalCompositeOperation='lighter'; pctx.imageSmoothingEnabled=true; pctx.drawImage(oc,0,0,W,H);
+  for(let i=0;i<LAY.n;i++){
+    const r=GAMMA[buf[i*3]], g=GAMMA[buf[i*3+1]], b=GAMMA[buf[i*3+2]];
+    if(r+g+b<9) continue;
+    pctx.fillStyle='rgb('+r+','+g+','+b+')'; pctx.beginPath();
+    pctx.arc(LAY.x[i]*W,LAY.y[i]*H,dpr*LAY.size[i]*(0.35+0.65*LAY.face[i])*1.55,0,6.2832); pctx.fill();
+  }
+  pctx.globalCompositeOperation='source-over';
+}
+async function frames(){
+  for(;;){
+    if(document.hidden || $('tab-live').classList.contains('hidden')){ await new Promise(r=>setTimeout(r,400)); continue; }
+    const t0 = performance.now();
+    try{ const r = await fetch('/api/frame',{cache:'no-store'}); paint(new Uint8Array(await r.arrayBuffer())); }
+    catch(e){ await new Promise(r=>setTimeout(r,1000)); continue; }
+    await new Promise(r=>setTimeout(r, Math.max(0, 50-(performance.now()-t0))));
+  }
+}
+window.addEventListener('resize', sizePreview);
+(async()=>{
+  await refresh();
+  try{ LAY = await (await fetch('/api/layout')).json(); sizePreview(); frames(); }catch(e){}
+})();
+</script>
+</body>
+</html>

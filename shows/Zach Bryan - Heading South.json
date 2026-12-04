@@ -1,0 +1,244 @@
+{
+ "track": "Zach Bryan - Heading South.mp3",
+ "fps": 40,
+ "duration": 171.69,
+ "bpm": 110.7,
+ "beats": 317,
+ "analysis": "Zach Bryan - Heading South.analysis.npz",
+ "fade": 0.45,
+ "accent": true,
+ "pulse": 0.4,
+ "lock": false,
+ "cues": [
+  {
+   "start": 1.859,
+   "end": 19.203,
+   "preset": "spiral",
+   "params": {
+    "period": 6.0
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.251
+  },
+  {
+   "start": 19.203,
+   "end": 36.547,
+   "preset": "matrix",
+   "params": {
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 1.661
+  },
+  {
+   "start": 36.547,
+   "end": 53.891,
+   "preset": "eq",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.891
+  },
+  {
+   "start": 53.891,
+   "end": 71.235,
+   "preset": "comet",
+   "params": {
+    "period": 1.084,
+    "color": [
+     255,
+     0,
+     120
+    ]
+   },
+   "level": 2,
+   "shape": "build",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 2.61
+  },
+  {
+   "start": 71.235,
+   "end": 88.578,
+   "preset": "blades",
+   "params": {
+    "period": 2.168,
+    "color": [
+     255,
+     0,
+     120
+    ]
+   },
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.313
+  },
+  {
+   "start": 88.578,
+   "end": 105.922,
+   "preset": "fire",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      255,
+      200,
+      0
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.568
+  },
+  {
+   "start": 105.922,
+   "end": 123.266,
+   "preset": "rainbow",
+   "params": {
+    "period": 6.0
+   },
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.374
+  },
+  {
+   "start": 123.266,
+   "end": 140.61,
+   "preset": "police",
+   "params": {
+    "hz": 3.69
+   },
+   "level": 2,
+   "shape": "drop",
+   "overlay": {
+    "preset": "beatpulse",
+    "params": {
+     "floor": 0.0,
+     "color": [
+      0,
+      90,
+      255
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.046
+  },
+  {
+   "start": 140.61,
+   "end": 149.282,
+   "preset": "eq",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.26
+  },
+  {
+   "start": 149.282,
+   "end": 170.962,
+   "preset": "lightning",
+   "params": {
+    "every": 0.8,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   "level": 0,
+   "shape": "drop",
+   "overlay": {
+    "preset": "tubepulse",
+    "params": {
+     "color": [
+      0,
+      200,
+      255
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.5
+  }
+ ],
+ "meta": {
+  "spotify_id": "spotify:track:2Dct3GykKZ58hpWRFfe2Qd",
+  "title": "Heading South",
+  "artists": [
+   "Zach Bryan"
+  ],
+  "artist": "Zach Bryan",
+  "album": "Heading South",
+  "art": "https://i.scdn.co/image/ab67616d0000b273cbb840da8e4bf45aec4503de",
+  "learned": "2026-12-04T00:30:34",
+  "align_s": 0.5004,
+  "how": "tapcap"
+ }
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>dev.mau5head.tapcap</string>
+	<key>CFBundleName</key>
+	<string>mau5head song learner</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>mau5head listens to Spotify the first time a song plays, to find its beats for the helmet's light show. Only the beat analysis is kept.</string>
+</dict>
+</plist>

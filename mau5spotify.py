@@ -107,7 +107,7 @@ def write(doc):
     os.replace(tmp, STORE)
 
 
-def login(client_id, open_browser=True, store=True):
+def login(client_id, open_browser=True, store=True, scope=SCOPE):
     """Authorisation Code with PKCE -- no client secret anywhere.
 
     PKCE exists for clients that cannot keep a secret, which is
@@ -124,7 +124,7 @@ def login(client_id, open_browser=True, store=True):
     state = _b64url(secrets.token_bytes(16))
     url = AUTH + "?" + urllib.parse.urlencode({
         "client_id": client_id, "response_type": "code",
-        "redirect_uri": REDIRECT, "scope": SCOPE, "state": state,
+        "redirect_uri": REDIRECT, "scope": scope, "state": state,
         "code_challenge_method": "S256", "code_challenge": challenge,
     })
 

@@ -1,6 +1,6 @@
 ---
 name: controller-state-and-open-decisions
-description: "Helmet controller as of 2026-10-30 -- now official WLED 16.0.1 (flashed from GLEDOPTO's 0.15.4), binary DDP from the phone, global limiter covers everything, standby button awaiting first use, still drives 622"
+description: "Helmet controller as of 2026-10-30 -- now official WLED 16.0.1 (flashed from GLEDOPTO's 0.15.4), binary DDP from the phone, global limiter covers everything, standby button awaiting first use, still drives 622; LED data on GPIO 13 since 2026-12-03"
 metadata:
   node_type: memory
   type: project
@@ -8,6 +8,13 @@ metadata:
   modified: 2026-10-30T14:28:23.731Z
 ---
 
+- **LED data is on GPIO 13 since 2026-12-03, not 16.** After the helmet went on
+  the wall it stayed dark while WLED read back all 622 LEDs driven: a known-good
+  strip on the controller's output got power and no data, so the GPIO 16 output
+  (pin or its level shifter) had failed. Jones moved the data wire and the bus to
+  GPIO 13 and it lit. Settings otherwise unchanged; scrubbed backup in
+  `data/cal/wled_cfg_backup_20261203-gpio13.json`. If it goes dark again with
+  `mau5peek` showing pixels driven, suspect the output stage first, not software.
 - **Firmware: official WLED 16.0.1 `ESP32_Ethernet`**, flashed over the air
   on 2026-10-30 07:13 with Jones's go-ahead, from GLEDOPTO's own 0.15.4
   build (`repo GLEDOPTO/WLED`, product GLEDOPTO_ETH). Settings carried over

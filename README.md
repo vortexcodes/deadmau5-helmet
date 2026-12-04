@@ -67,6 +67,14 @@ the phone
   remote/offline/   that player: the engine, guard and show player in JS
   mau5spotify.py    lets the player follow Spotify
 
+the wall
+  mau5home.py       follows whatever Spotify plays and runs that song's show;
+                    the page at http://127.0.0.1:8790 controls it
+  mau5nowplaying.py what is playing: Spotify on this Mac, or the account's Web API
+  mau5library.py    which show belongs to which track; play counts; Liked Songs
+  mau5learn.py      learns a song the first time it plays on this Mac (tools/home/
+                    tapcap.swift records Spotify's audio; only the analysis is kept)
+
 from somewhere else
   mau5relay.py      one token-guarded door to the helmet and the camera
   mau5eye.py        a camera page any device can be

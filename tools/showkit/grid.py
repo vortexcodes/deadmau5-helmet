@@ -30,7 +30,9 @@ CH = " .:-=+*#%@"
 def env_of(mp3):
     os.makedirs(WORK, exist_ok=True)
     p = os.path.join(WORK, re.sub(r"\W+", "_", os.path.basename(mp3)) + ".env.npz")
-    if os.path.exists(p) and os.path.getmtime(p) >= os.path.getmtime(mp3):
+    # Without the audio (a cloud session: MP3s are never committed) the cached
+    # envelopes are all there is, so use them as they are.
+    if os.path.exists(p) and (not os.path.exists(mp3) or os.path.getmtime(p) >= os.path.getmtime(mp3)):
         z = np.load(p)
         return {k: z[k] for k in z.files}
     raw = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", mp3, "-ac", "1",

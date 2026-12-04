@@ -210,7 +210,7 @@ def _helmet(w, info):
     say(OK if mau5offline.count_agrees(n, mau5map.TOTAL_N) else WARN, "helmet",
         "%d LEDs configured (map has %d)" % (n, mau5map.TOTAL_N),
         None if mau5offline.count_agrees(n, mau5map.TOTAL_N) else
-        "python3 mau5wled.py %s --one-bus %d --pin 16, then "
+        "python3 mau5wled.py %s --one-bus %d --pin 13, then "
         "python3 mau5offline.py config --host %s --apply"
         % (ip, mau5map.TOTAL_N, ip))
     buses = w.buses()

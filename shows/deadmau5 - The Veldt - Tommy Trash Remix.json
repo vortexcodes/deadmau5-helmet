@@ -1,0 +1,627 @@
+{
+ "track": "deadmau5 - The Veldt - Tommy Trash Remix.mp3",
+ "fps": 40,
+ "duration": 412.5,
+ "bpm": 128.0,
+ "beats": 880,
+ "analysis": "deadmau5 - The Veldt - Tommy Trash Remix.analysis.npz",
+ "fade": 0.45,
+ "accent": true,
+ "pulse": 0.4,
+ "lock": true,
+ "cues": [
+  {
+   "start": 0.2,
+   "end": 7.7,
+   "preset": "comet",
+   "params": {
+    "period": 0.469,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 3,
+   "shape": "build",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 2.296
+  },
+  {
+   "start": 7.7,
+   "end": 15.2,
+   "preset": "strobe",
+   "params": {
+    "hz": 6.0,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 3,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 2.252
+  },
+  {
+   "start": 15.2,
+   "end": 22.7,
+   "preset": "rainbow",
+   "params": {
+    "period": 2.5
+   },
+   "level": 3,
+   "shape": "steady",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.621
+  },
+  {
+   "start": 22.7,
+   "end": 30.2,
+   "preset": "tubepulse",
+   "params": {
+    "period": 0.938,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 3,
+   "shape": "fall",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 2.416
+  },
+  {
+   "start": 30.2,
+   "end": 37.7,
+   "preset": "lightning",
+   "params": {
+    "every": 0.8,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 3,
+   "shape": "drop",
+   "overlay": {
+    "preset": "beatpulse",
+    "params": {
+     "floor": 0.0,
+     "color": [
+      120,
+      0,
+      255
+     ]
+    },
+    "band": "bass",
+    "gain": 0.9,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 2.35
+  },
+  {
+   "start": 37.7,
+   "end": 45.2,
+   "preset": "confetti",
+   "params": {
+    "rate": 26.0
+   },
+   "level": 3,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 3.319
+  },
+  {
+   "start": 45.2,
+   "end": 52.7,
+   "preset": "fire",
+   "params": {
+    "speed": 1.8
+   },
+   "level": 3,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.773
+  },
+  {
+   "start": 52.7,
+   "end": 60.2,
+   "preset": "twinkle",
+   "params": {
+    "period": 0.938,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 3,
+   "shape": "fall",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 2.675
+  },
+  {
+   "start": 60.2,
+   "end": 90.201,
+   "preset": "matrix",
+   "params": {
+    "color": [
+     255,
+     0,
+     120
+    ]
+   },
+   "level": 0,
+   "shape": "build",
+   "gain": 0.732
+  },
+  {
+   "start": 90.201,
+   "end": 120.201,
+   "preset": "wipe",
+   "params": {
+    "period": 3.75,
+    "a": [
+     255,
+     255,
+     255
+    ],
+    "b": [
+     0,
+     200,
+     255
+    ]
+   },
+   "level": 0,
+   "shape": "build",
+   "gain": 0.2
+  },
+  {
+   "start": 120.201,
+   "end": 127.701,
+   "preset": "ripple",
+   "params": {
+    "period": 3.4,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 0,
+   "shape": "steady",
+   "gain": 1.411
+  },
+  {
+   "start": 127.701,
+   "end": 142.701,
+   "preset": "spiral",
+   "params": {
+    "period": 6.0
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.251
+  },
+  {
+   "start": 142.701,
+   "end": 157.702,
+   "preset": "fire",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.607
+  },
+  {
+   "start": 157.702,
+   "end": 172.702,
+   "preset": "split",
+   "params": {
+    "shell": "plasma",
+    "ears": "chase"
+   },
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.57
+  },
+  {
+   "start": 172.702,
+   "end": 187.702,
+   "preset": "rainbow",
+   "params": {
+    "period": 6.0
+   },
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.429
+  },
+  {
+   "start": 187.702,
+   "end": 202.702,
+   "preset": "chase",
+   "params": {
+    "period": 0.938,
+    "color": [
+     255,
+     0,
+     120
+    ]
+   },
+   "level": 2,
+   "shape": "build",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.452
+  },
+  {
+   "start": 202.702,
+   "end": 232.703,
+   "preset": "wave",
+   "params": {
+    "period": 5.0,
+    "length": 0.8,
+    "color": [
+     0,
+     255,
+     140
+    ]
+   },
+   "level": 0,
+   "shape": "steady",
+   "gain": 0.301
+  },
+  {
+   "start": 232.703,
+   "end": 247.703,
+   "preset": "gradient",
+   "params": {
+    "period": 14.0,
+    "a": [
+     255,
+     40,
+     0
+    ],
+    "b": [
+     255,
+     150,
+     0
+    ]
+   },
+   "level": 0,
+   "shape": "steady",
+   "gain": 0.2
+  },
+  {
+   "start": 247.703,
+   "end": 262.703,
+   "preset": "eyes",
+   "params": {
+    "period": 7.5,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 0,
+   "shape": "steady",
+   "gain": 2.289
+  },
+  {
+   "start": 262.703,
+   "end": 277.703,
+   "preset": "wipe",
+   "params": {
+    "period": 3.75,
+    "a": [
+     255,
+     40,
+     0
+    ],
+    "b": [
+     255,
+     150,
+     0
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.246
+  },
+  {
+   "start": 277.703,
+   "end": 292.703,
+   "preset": "scanner",
+   "params": {
+    "period": 3.75,
+    "color": [
+     255,
+     40,
+     0
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 2.329
+  },
+  {
+   "start": 292.703,
+   "end": 307.703,
+   "preset": "comet",
+   "params": {
+    "period": 4.0,
+    "color": [
+     0,
+     180,
+     255
+    ]
+   },
+   "level": 1,
+   "shape": "build",
+   "gain": 1.382
+  },
+  {
+   "start": 307.703,
+   "end": 322.704,
+   "preset": "sparkle",
+   "params": {},
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.585
+  },
+  {
+   "start": 322.704,
+   "end": 330.204,
+   "preset": "spiral",
+   "params": {
+    "period": 6.0
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.251
+  },
+  {
+   "start": 330.204,
+   "end": 337.704,
+   "preset": "fire",
+   "params": {
+    "speed": 1.8
+   },
+   "level": 3,
+   "shape": "steady",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      255,
+      200,
+      0
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.865
+  },
+  {
+   "start": 337.704,
+   "end": 345.204,
+   "preset": "lightning",
+   "params": {
+    "every": 1.1,
+    "color": [
+     255,
+     0,
+     120
+    ]
+   },
+   "level": 3,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 2.953
+  },
+  {
+   "start": 345.204,
+   "end": 352.704,
+   "preset": "eq",
+   "params": {},
+   "level": 3,
+   "shape": "steady",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      255,
+      200,
+      0
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.565
+  },
+  {
+   "start": 352.704,
+   "end": 367.704,
+   "preset": "comet",
+   "params": {
+    "period": 4.0,
+    "color": [
+     0,
+     255,
+     140
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 1.522
+  },
+  {
+   "start": 367.704,
+   "end": 382.704,
+   "preset": "earspin",
+   "params": {
+    "period": 2.4,
+    "color": [
+     0,
+     255,
+     140
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 1.604
+  },
+  {
+   "start": 382.704,
+   "end": 410.83,
+   "preset": "breathe",
+   "params": {
+    "period": 8.0,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   "level": 0,
+   "shape": "steady",
+   "gain": 0.277
+  }
+ ],
+ "meta": {
+  "spotify_id": "spotify:track:381t432jAlurJ6aNetummm",
+  "title": "The Veldt - Tommy Trash Remix",
+  "artists": [
+   "deadmau5"
+  ],
+  "artist": "deadmau5",
+  "album": "The Veldt EP",
+  "art": "https://i.scdn.co/image/ab67616d0000b2730ba2ccd79bb99417cd1bd7a8",
+  "learned": "2026-12-04T00:17:58",
+  "align_s": 0.5758,
+  "how": "tapcap"
+ }
+}

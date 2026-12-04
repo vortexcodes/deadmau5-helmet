@@ -479,7 +479,7 @@ def cue_mean(h, name, params, samples=24, period=4.0):
         for i in range(samples)]))
 
 
-def build(track, fps=40, out=None, seed=None, verbose=False):
+def build(track, fps=40, out=None, seed=None, verbose=False, palettes=None):
     """Turn a track into a show, phrase by phrase.
 
     Three things the previous version did not do.  It changes on
@@ -497,7 +497,10 @@ def build(track, fps=40, out=None, seed=None, verbose=False):
     # afresh in every process, so rebuilding a show gave a different show
     # each time and no tuning could be repeated.
     rng = random.Random(seed if seed is not None else zlib.crc32(base.encode()))
-    pal_of = _palette_regions(m)
+    # `palettes` replaces the stock ones: mau5learn passes colours taken
+    # from the album art, so a learned song looks like its own cover.
+    pals = [tuple(map(tuple, p)) for p in palettes] if palettes else PALETTES
+    pal_of = [r % len(pals) for r in _palette_regions(m)]
     phrases = _phrases(m)
     recent, cues = [], []
 
@@ -510,7 +513,7 @@ def build(track, fps=40, out=None, seed=None, verbose=False):
         name, kw = _pick(pool, recent, rng, bias=bias)
         recent = ([name] + recent)[:5]
 
-        pal = PALETTES[pal_of[min(ph["b0"], len(pal_of) - 1)]]
+        pal = pals[pal_of[min(ph["b0"], len(pal_of) - 1)]]
         kw = _musical_params(name, kw, m, ph)
         cls = E.REGISTRY[name]
         if "color" in cls.params and "color" not in kw:

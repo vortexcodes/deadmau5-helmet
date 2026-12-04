@@ -141,7 +141,7 @@ class WLED:
         b0 = ins[0] if ins else {}
         bus = dict(b0)
         bus.update({"start": 0, "len": int(count),
-                    "pin": [int(pin) if pin is not None else (b0.get("pin") or [16])[0]],
+                    "pin": [int(pin) if pin is not None else (b0.get("pin") or [13])[0]],
                     "order": int(order) if order is not None else b0.get("order", 0),
                     "type": int(kind) if kind is not None else b0.get("type", 22),
                     "rev": False, "skip": 0, "ref": b0.get("ref", False)})

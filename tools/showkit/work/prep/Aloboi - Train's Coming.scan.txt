@@ -1,0 +1,9 @@
+estimator: 170.009 BPM, first bar 0.204 s, tempo lock 0.659, bar lock 0.31378427258115993; song 101.6 s
+refined over the whole song: spb 0.352929 = 170.006 BPM
+first half 170.023 BPM, second half 170.023 BPM (these should agree within 0.05)
+phase of the music against that grid per 8 bars, ms (flat = right; one 16th = 88 ms; contrast under 1.15 means sparse, ignore it):
+  0:-2(1.11)  8:-6(2.48)  16:-6(2.09)  24:-8(2.08)  32:-12(3.05)  40:-6(3.55)  48:-6(3.96)  56:-4(3.01)  64:-8(3.63)
+change per beat position, estimator's bar 1 at 0.204 s: 0:1.39 1:1.10 2:1.19 3:1.26  (the highest is where bars really start, 0 = estimator is right)
+strongest phrase positions, in beats mod 32 from that bar 1: 28(3.27), 31(2.58), 30(2.35), 12(2.23), 27(2.05), 29(1.98)
+biggest single changes (time, beat from bar 1, beat mod 4): 0.9s b2 m2; 9.4s b26 m2; 9.7s b27 m3; 10.4s b29 m1; 15.7s b44 m0; 17.1s b48 m0; 22.1s b62 m2; 27.0s b76 m0; 28.4s b80 m0; 32.7s b92 m0; 33.4s b94 m2; 55.3s b156 m0; 56.0s b158 m2; 83.5s b236 m0; 84.2s b238 m2; 88.8s b251 m3; 89.1s b252 m0; 89.5s b253 m1; 89.8s b254 m2; 90.2s b255 m3; 90.6s b256 m0; 90.9s b257 m1; 94.8s b268 m0; 100.4s b284 m0
+suggested next: grid.py fold with --spb 0.352929 --anchor 0.204, decide the bar line, then grid.py write

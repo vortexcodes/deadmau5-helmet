@@ -1,0 +1,280 @@
+{
+ "track": "deadmau5 - Monophobia.mp3",
+ "fps": 40,
+ "duration": 214.67,
+ "bpm": 128.04,
+ "beats": 458,
+ "analysis": "deadmau5 - Monophobia.analysis.npz",
+ "fade": 0.45,
+ "accent": true,
+ "pulse": 0.4,
+ "lock": true,
+ "cues": [
+  {
+   "start": 1.065,
+   "end": 31.057,
+   "preset": "chase",
+   "params": {
+    "period": 3.749,
+    "color": [
+     37,
+     16,
+     238
+    ]
+   },
+   "level": 0,
+   "shape": "build",
+   "gain": 1.239
+  },
+  {
+   "start": 31.057,
+   "end": 46.053,
+   "preset": "ripple",
+   "params": {
+    "period": 3.4,
+    "color": [
+     223,
+     31,
+     59
+    ]
+   },
+   "level": 0,
+   "shape": "steady",
+   "gain": 1.962
+  },
+  {
+   "start": 46.053,
+   "end": 61.048,
+   "preset": "scanner",
+   "params": {
+    "bounce": false,
+    "period": 0.937,
+    "color": [
+     37,
+     16,
+     238
+    ]
+   },
+   "level": 2,
+   "shape": "build",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.687
+  },
+  {
+   "start": 61.048,
+   "end": 76.044,
+   "preset": "split",
+   "params": {
+    "shell": "plasma",
+    "ears": "chase"
+   },
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.48
+  },
+  {
+   "start": 76.044,
+   "end": 91.04,
+   "preset": "plasma",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      223,
+      31,
+      59
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.388
+  },
+  {
+   "start": 91.04,
+   "end": 106.035,
+   "preset": "blades",
+   "params": {
+    "period": 1.874,
+    "color": [
+     224,
+     156,
+     30
+    ]
+   },
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "sparkle",
+    "params": {
+     "density": 0.1
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.178
+  },
+  {
+   "start": 106.035,
+   "end": 121.031,
+   "preset": "eq",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "twinkle",
+    "params": {
+     "density": 0.08,
+     "color": [
+      37,
+      16,
+      238
+     ]
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 1.141
+  },
+  {
+   "start": 121.031,
+   "end": 128.529,
+   "preset": "fire",
+   "params": {},
+   "level": 2,
+   "shape": "steady",
+   "overlay": {
+    "preset": "confetti",
+    "params": {
+     "rate": 9.0
+    },
+    "band": "high",
+    "gain": 0.7,
+    "floor": 0.1,
+    "mix": "add"
+   },
+   "gain": 0.607
+  },
+  {
+   "start": 128.529,
+   "end": 151.023,
+   "preset": "matrix",
+   "params": {
+    "color": [
+     37,
+     16,
+     238
+    ]
+   },
+   "level": 0,
+   "shape": "build",
+   "gain": 0.943
+  },
+  {
+   "start": 151.023,
+   "end": 166.018,
+   "preset": "chase",
+   "params": {
+    "period": 2.2,
+    "color": [
+     224,
+     156,
+     30
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 1.642
+  },
+  {
+   "start": 166.018,
+   "end": 181.014,
+   "preset": "comet",
+   "params": {
+    "period": 4.0,
+    "color": [
+     223,
+     31,
+     59
+    ]
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 1.92
+  },
+  {
+   "start": 181.014,
+   "end": 196.01,
+   "preset": "spiral",
+   "params": {
+    "period": 6.0
+   },
+   "level": 1,
+   "shape": "steady",
+   "gain": 0.251
+  },
+  {
+   "start": 196.01,
+   "end": 212.88,
+   "preset": "wipe",
+   "params": {
+    "period": 1.874,
+    "a": [
+     37,
+     16,
+     238
+    ],
+    "b": [
+     223,
+     31,
+     59
+    ]
+   },
+   "level": 1,
+   "shape": "build",
+   "gain": 0.315
+  }
+ ],
+ "meta": {
+  "spotify_id": "spotify:track:4lm4YmhflH9ycJLidfzo0v",
+  "title": "Monophobia",
+  "artists": [
+   "deadmau5"
+  ],
+  "artist": "deadmau5",
+  "album": "mau5ville: Level 1",
+  "art": "https://i.scdn.co/image/ab67616d0000b273fb0bcdcbaf31c5830053851c",
+  "learned": "2026-12-04T00:11:03",
+  "align_s": 0.4146,
+  "how": "tapcap"
+ }
+}
