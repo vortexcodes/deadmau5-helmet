@@ -401,5 +401,2344 @@
   "learned": "2026-12-04T00:23:19",
   "align_s": 0.6318,
   "how": "tapcap"
+ },
+ "scenes": {
+  "v": 1,
+  "src": "9674162:e4468f4ac343c6cd62e5743a7dce29d56d1c9edb",
+  "treatment": "ee6a549f1d6b",
+  "grid": {
+   "t0": 0.237,
+   "spb": 0.441404,
+   "lead": 0.0
+  },
+  "bars": 125,
+  "pal": {
+   "term": {
+    "stops": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      30,
+      6
+     ],
+     [
+      0,
+      150,
+      40
+     ],
+     [
+      90,
+      255,
+      110
+     ],
+     [
+      210,
+      255,
+      210
+     ]
+    ],
+    "wrap": false
+   },
+   "ransom": {
+    "stops": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      50,
+      0,
+      0
+     ],
+     [
+      200,
+      0,
+      10
+     ],
+     [
+      255,
+      60,
+      30
+     ],
+     [
+      255,
+      190,
+      160
+     ]
+    ],
+    "wrap": false
+   },
+   "mix": {
+    "stops": [
+     [
+      0,
+      150,
+      40
+     ],
+     [
+      140,
+      140,
+      0
+     ],
+     [
+      230,
+      40,
+      0
+     ],
+     [
+      255,
+      0,
+      20
+     ]
+    ],
+    "wrap": false
+   },
+   "static": {
+    "stops": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      255,
+      0,
+      30
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      90,
+      255,
+      110
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "wrap": false
+   },
+   "white": {
+    "stops": [
+     [
+      255,
+      200,
+      200
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "wrap": false
+   }
+  },
+  "scenes": [
+   {
+    "name": "dark",
+    "from": -1.0,
+    "to": 0.0,
+    "out": 0.0,
+    "pump": null,
+    "layers": [
+     {
+      "fx": "orb",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "ramp": [
+        0.0,
+        0.4
+       ]
+      },
+      "c": {
+       "n": 0.9
+      },
+      "gate": {
+       "pat": "x.",
+       "step": 0.5,
+       "decay": 0.3,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "x": {
+       "n": 0.0
+      },
+      "y": {
+       "n": 140.0
+      },
+      "rad": {
+       "n": 10.0
+      },
+      "soft": {
+       "n": 12.0
+      },
+      "wx": {
+       "n": 0.0
+      },
+      "wy": {
+       "n": 0.0
+      },
+      "xf": {
+       "n": 0.125
+      },
+      "yf": {
+       "n": 0.125
+      },
+      "xp": {
+       "n": 0.0
+      },
+      "yp": {
+       "n": 0.25
+      },
+      "cgrad": {
+       "n": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "name": "boot",
+    "from": 0.0,
+    "to": 4.0,
+    "out": 0.0,
+    "pump": null,
+    "layers": [
+     {
+      "fx": "orb",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.5
+      },
+      "c": {
+       "n": 0.9
+      },
+      "gate": {
+       "pat": "x.",
+       "step": 0.5,
+       "decay": 0.3,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "x": {
+       "n": 0.0
+      },
+      "y": {
+       "n": 140.0
+      },
+      "rad": {
+       "n": 10.0
+      },
+      "soft": {
+       "n": 12.0
+      },
+      "wx": {
+       "n": 0.0
+      },
+      "wy": {
+       "n": 0.0
+      },
+      "xf": {
+       "n": 0.125
+      },
+      "yf": {
+       "n": 0.125
+      },
+      "xp": {
+       "n": 0.0
+      },
+      "yp": {
+       "n": 0.25
+      },
+      "cgrad": {
+       "n": 0.0
+      }
+     },
+     {
+      "fx": "grad",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "ramp": [
+        0.0,
+        0.06
+       ]
+      },
+      "c": {
+       "n": 0.5
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "scale": {
+       "n": 3.0
+      },
+      "speed": {
+       "n": -0.25
+      },
+      "ofs": {
+       "n": 0.0
+      },
+      "warp": {
+       "n": 0.0
+      },
+      "wscale": {
+       "n": 1.0
+      },
+      "wspeed": {
+       "n": 0.0
+      },
+      "lo": {
+       "n": 0.0
+      },
+      "hi": {
+       "n": 0.7
+      },
+      "axis": "y",
+      "axis2": "x",
+      "wave": "tri"
+     }
+    ]
+   },
+   {
+    "name": "main",
+    "from": 4.0,
+    "to": 20.0,
+    "out": 0.0,
+    "pump": {
+     "pat": "x...x...x...x...",
+     "step": 0.25,
+     "decay": 0.5,
+     "depth": 0.2
+    },
+    "layers": [
+     {
+      "fx": "sparks",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.5
+      },
+      "c": {
+       "n": 0.75
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "rate": {
+       "n": 6.0
+      },
+      "life": {
+       "n": 1.2
+      },
+      "spread": {
+       "n": 0.25
+      },
+      "nbr": {
+       "n": 0.9
+      },
+      "loop": 0,
+      "seed": 17.0
+     },
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.32
+      },
+      "c": {
+       "n": 0.8
+      },
+      "gate": {
+       "pat": "x...x...x...x...",
+       "step": 0.25,
+       "decay": 0.6,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "blades",
+      "on": "tubes",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.3
+      },
+      "c": {
+       "n": 0.65
+      },
+      "gate": {
+       "pat": "....x.......x...",
+       "step": 0.25,
+       "decay": 0.8,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 1.0,
+       "out": 0.0
+      },
+      "step": {
+       "n": 1.0
+      },
+      "rise": {
+       "n": 0.1
+      },
+      "keep": {
+       "n": 0.0
+      },
+      "ctip": {
+       "n": 1.0
+      },
+      "rim": {
+       "n": 0.0
+      },
+      "seq": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "side": "both"
+     },
+     {
+      "fx": "grad",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.045
+      },
+      "c": {
+       "n": 0.5
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "scale": {
+       "n": 3.0
+      },
+      "speed": {
+       "n": -0.25
+      },
+      "ofs": {
+       "n": 0.0
+      },
+      "warp": {
+       "n": 0.0
+      },
+      "wscale": {
+       "n": 1.0
+      },
+      "wspeed": {
+       "n": 0.0
+      },
+      "lo": {
+       "n": 0.0
+      },
+      "hi": {
+       "n": 0.7
+      },
+      "axis": "y",
+      "axis2": "x",
+      "wave": "tri"
+     },
+     {
+      "fx": "orb",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.3
+      },
+      "c": {
+       "n": 0.9
+      },
+      "gate": {
+       "pat": "x.",
+       "step": 0.5,
+       "decay": 0.3,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "x": {
+       "n": 0.0
+      },
+      "y": {
+       "n": 140.0
+      },
+      "rad": {
+       "n": 10.0
+      },
+      "soft": {
+       "n": 12.0
+      },
+      "wx": {
+       "n": 0.0
+      },
+      "wy": {
+       "n": 0.0
+      },
+      "xf": {
+       "n": 0.125
+      },
+      "yf": {
+       "n": 0.125
+      },
+      "xp": {
+       "n": 0.0
+      },
+      "yp": {
+       "n": 0.25
+      },
+      "cgrad": {
+       "n": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "name": "red",
+    "from": 20.0,
+    "to": 28.0,
+    "out": 0.0,
+    "pump": {
+     "pat": "x...x...x...x...",
+     "step": 0.25,
+     "decay": 0.5,
+     "depth": 0.2
+    },
+    "layers": [
+     {
+      "fx": "sparks",
+      "on": "shell",
+      "mix": "add",
+      "pal": "mix",
+      "gain": {
+       "n": 0.5
+      },
+      "c": {
+       "ramp": [
+        0.1,
+        0.9
+       ]
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "rate": {
+       "n": 6.0
+      },
+      "life": {
+       "n": 1.2
+      },
+      "spread": {
+       "n": 0.25
+      },
+      "nbr": {
+       "n": 0.9
+      },
+      "loop": 0,
+      "seed": 17.0
+     },
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "mix",
+      "gain": {
+       "n": 0.32
+      },
+      "c": {
+       "ramp": [
+        0.1,
+        0.9
+       ]
+      },
+      "gate": {
+       "pat": "x...x...x...x...",
+       "step": 0.25,
+       "decay": 0.6,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "blades",
+      "on": "tubes",
+      "mix": "add",
+      "pal": "mix",
+      "gain": {
+       "n": 0.3
+      },
+      "c": {
+       "ramp": [
+        0.1,
+        0.9
+       ]
+      },
+      "gate": {
+       "pat": "....x.......x...",
+       "step": 0.25,
+       "decay": 0.8,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "step": {
+       "n": 1.0
+      },
+      "rise": {
+       "n": 0.1
+      },
+      "keep": {
+       "n": 0.0
+      },
+      "ctip": {
+       "n": 1.0
+      },
+      "rim": {
+       "n": 0.0
+      },
+      "seq": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "side": "both"
+     },
+     {
+      "fx": "grad",
+      "on": "shell",
+      "mix": "add",
+      "pal": "mix",
+      "gain": {
+       "n": 0.045
+      },
+      "c": {
+       "n": 0.5
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "scale": {
+       "n": 3.0
+      },
+      "speed": {
+       "n": -0.25
+      },
+      "ofs": {
+       "n": 0.0
+      },
+      "warp": {
+       "n": 0.0
+      },
+      "wscale": {
+       "n": 1.0
+      },
+      "wspeed": {
+       "n": 0.0
+      },
+      "lo": {
+       "n": 0.0
+      },
+      "hi": {
+       "n": 0.7
+      },
+      "axis": "y",
+      "axis2": "x",
+      "wave": "tri"
+     }
+    ]
+   },
+   {
+    "name": "ransom",
+    "from": 28.0,
+    "to": 36.0,
+    "out": 0.0,
+    "pump": null,
+    "layers": [
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.2
+      },
+      "c": {
+       "n": 0.6
+      },
+      "gate": {
+       "pat": "x",
+       "step": 2.0,
+       "decay": 1.8,
+       "floor": 0.15
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "sweep",
+      "on": "tubes",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.28
+      },
+      "c": {
+       "n": 0.6
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "speed": {
+       "n": 0.25
+      },
+      "width": {
+       "n": 0.15
+      },
+      "soft": {
+       "n": 0.1
+      },
+      "cgrad": {
+       "n": 0.3
+      },
+      "from": {
+       "n": -0.05
+      },
+      "to": {
+       "n": 1.0
+      },
+      "axis": "al",
+      "shape": "p",
+      "mode": "fill"
+     }
+    ]
+   },
+   {
+    "name": "verse",
+    "from": 36.0,
+    "to": 48.0,
+    "out": 0.0,
+    "pump": null,
+    "layers": [
+     {
+      "fx": "orb",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.4
+      },
+      "c": {
+       "n": 0.9
+      },
+      "gate": {
+       "pat": "x.",
+       "step": 0.5,
+       "decay": 0.3,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "x": {
+       "n": 0.0
+      },
+      "y": {
+       "n": 140.0
+      },
+      "rad": {
+       "n": 10.0
+      },
+      "soft": {
+       "n": 12.0
+      },
+      "wx": {
+       "n": 0.0
+      },
+      "wy": {
+       "n": 0.0
+      },
+      "xf": {
+       "n": 0.125
+      },
+      "yf": {
+       "n": 0.125
+      },
+      "xp": {
+       "n": 0.0
+      },
+      "yp": {
+       "n": 0.25
+      },
+      "cgrad": {
+       "n": 0.0
+      }
+     },
+     {
+      "fx": "grad",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.06
+      },
+      "c": {
+       "n": 0.5
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "scale": {
+       "n": 3.0
+      },
+      "speed": {
+       "n": -0.25
+      },
+      "ofs": {
+       "n": 0.0
+      },
+      "warp": {
+       "n": 0.0
+      },
+      "wscale": {
+       "n": 1.0
+      },
+      "wspeed": {
+       "n": 0.0
+      },
+      "lo": {
+       "n": 0.0
+      },
+      "hi": {
+       "n": 0.7
+      },
+      "axis": "y",
+      "axis2": "x",
+      "wave": "tri"
+     },
+     {
+      "fx": "sparks",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.22
+      },
+      "c": {
+       "n": 0.75
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "rate": {
+       "n": 1.0
+      },
+      "life": {
+       "n": 1.2
+      },
+      "spread": {
+       "n": 0.25
+      },
+      "nbr": {
+       "n": 0.9
+      },
+      "loop": 0,
+      "seed": 17.0
+     },
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.3
+      },
+      "c": {
+       "n": 0.7
+      },
+      "gate": {
+       "pat": "x",
+       "step": 32.0,
+       "decay": 3.0,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "name": "kicks",
+    "from": 48.0,
+    "to": 54.0,
+    "out": 0.5,
+    "pump": null,
+    "layers": [
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "mix",
+      "gain": {
+       "n": 0.32
+      },
+      "c": {
+       "ramp": [
+        0.1,
+        0.9
+       ]
+      },
+      "gate": {
+       "pat": "x.......x.......",
+       "step": 0.25,
+       "decay": 0.6,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "sparks",
+      "on": "shell",
+      "mix": "add",
+      "pal": "mix",
+      "gain": {
+       "n": 0.26
+      },
+      "c": {
+       "ramp": [
+        0.2,
+        0.9
+       ]
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "rate": {
+       "keys": [
+        [
+         48.0,
+         1.0
+        ],
+        [
+         50.0,
+         2.0
+        ],
+        [
+         52.0,
+         4.0
+        ]
+       ]
+      },
+      "life": {
+       "n": 1.2
+      },
+      "spread": {
+       "n": 0.25
+      },
+      "nbr": {
+       "n": 0.9
+      },
+      "loop": 0,
+      "seed": 17.0
+     },
+     {
+      "fx": "sweep",
+      "on": "tubes",
+      "mix": "add",
+      "pal": "mix",
+      "gain": {
+       "n": 0.24
+      },
+      "c": {
+       "n": 0.6
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "speed": {
+       "n": 0.25
+      },
+      "width": {
+       "n": 0.15
+      },
+      "soft": {
+       "n": 0.1
+      },
+      "cgrad": {
+       "n": 0.3
+      },
+      "from": {
+       "n": -0.05
+      },
+      "to": {
+       "n": 1.0
+      },
+      "axis": "al",
+      "shape": "p",
+      "mode": "fill"
+     }
+    ]
+   },
+   {
+    "name": "main2",
+    "from": 54.0,
+    "to": 72.0,
+    "out": 0.0,
+    "pump": {
+     "pat": "x...x...x...x...",
+     "step": 0.25,
+     "decay": 0.5,
+     "depth": 0.2
+    },
+    "layers": [
+     {
+      "fx": "sparks",
+      "on": "shell",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.5
+      },
+      "c": {
+       "n": 0.75
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "rate": {
+       "n": 6.0
+      },
+      "life": {
+       "n": 1.2
+      },
+      "spread": {
+       "n": 0.25
+      },
+      "nbr": {
+       "n": 0.9
+      },
+      "loop": 0,
+      "seed": 17.0
+     },
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.32
+      },
+      "c": {
+       "n": 0.8
+      },
+      "gate": {
+       "pat": "x...x...x...x...",
+       "step": 0.25,
+       "decay": 0.6,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "blades",
+      "on": "tubes",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.3
+      },
+      "c": {
+       "n": 0.65
+      },
+      "gate": {
+       "pat": "....x.......x...",
+       "step": 0.25,
+       "decay": 0.8,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "step": {
+       "n": 1.0
+      },
+      "rise": {
+       "n": 0.1
+      },
+      "keep": {
+       "n": 0.0
+      },
+      "ctip": {
+       "n": 1.0
+      },
+      "rim": {
+       "n": 0.0
+      },
+      "seq": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "side": "both"
+     },
+     {
+      "fx": "twinkle",
+      "on": "shell",
+      "mix": "add",
+      "pal": "static",
+      "gain": {
+       "n": 0.1
+      },
+      "c": {
+       "n": 0.6
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "rate": {
+       "n": 4.0
+      },
+      "sharp": {
+       "n": 3.0
+      },
+      "spread": {
+       "n": 0.8
+      },
+      "dens": {
+       "n": 0.4
+      },
+      "seed": 23.0
+     },
+     {
+      "fx": "grad",
+      "on": "shell",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.045
+      },
+      "c": {
+       "n": 0.5
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "scale": {
+       "n": 3.0
+      },
+      "speed": {
+       "n": -0.25
+      },
+      "ofs": {
+       "n": 0.0
+      },
+      "warp": {
+       "n": 0.0
+      },
+      "wscale": {
+       "n": 1.0
+      },
+      "wspeed": {
+       "n": 0.0
+      },
+      "lo": {
+       "n": 0.0
+      },
+      "hi": {
+       "n": 0.7
+      },
+      "axis": "y",
+      "axis2": "x",
+      "wave": "tri"
+     }
+    ]
+   },
+   {
+    "name": "sparse",
+    "from": 72.0,
+    "to": 88.0,
+    "out": 0.5,
+    "pump": null,
+    "layers": [
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "keys": [
+        [
+         72.0,
+         0.25
+        ],
+        [
+         80.0,
+         0.18
+        ]
+       ]
+      },
+      "c": {
+       "n": 0.6
+      },
+      "gate": {
+       "pat": "x",
+       "step": 2.0,
+       "decay": 1.8,
+       "floor": 0.15
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "sweep",
+      "on": "tubes",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "keys": [
+        [
+         72.0,
+         0.0
+        ],
+        [
+         80.0,
+         0.28
+        ]
+       ]
+      },
+      "c": {
+       "n": 0.6
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "speed": {
+       "n": 0.25
+      },
+      "width": {
+       "n": 0.15
+      },
+      "soft": {
+       "n": 0.1
+      },
+      "cgrad": {
+       "n": 0.3
+      },
+      "from": {
+       "keys": [
+        [
+         72.0,
+         -0.05
+        ]
+       ]
+      },
+      "to": {
+       "n": 1.0
+      },
+      "axis": "al",
+      "shape": "p",
+      "mode": "fill"
+     },
+     {
+      "fx": "orb",
+      "on": "shell",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "keys": [
+        [
+         72.0,
+         0.4
+        ],
+        [
+         80.0,
+         0.0
+        ]
+       ]
+      },
+      "c": {
+       "n": 0.9
+      },
+      "gate": {
+       "pat": "x.",
+       "step": 0.5,
+       "decay": 0.3,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "x": {
+       "n": 0.0
+      },
+      "y": {
+       "n": 140.0
+      },
+      "rad": {
+       "n": 10.0
+      },
+      "soft": {
+       "n": 12.0
+      },
+      "wx": {
+       "n": 0.0
+      },
+      "wy": {
+       "n": 0.0
+      },
+      "xf": {
+       "n": 0.125
+      },
+      "yf": {
+       "n": 0.125
+      },
+      "xp": {
+       "n": 0.0
+      },
+      "yp": {
+       "n": 0.25
+      },
+      "cgrad": {
+       "n": 0.0
+      }
+     },
+     {
+      "fx": "twinkle",
+      "on": "shell",
+      "mix": "add",
+      "pal": "static",
+      "gain": {
+       "keys": [
+        [
+         72.0,
+         0.06
+        ],
+        [
+         80.0,
+         0.0
+        ],
+        [
+         86.0,
+         0.08
+        ]
+       ]
+      },
+      "c": {
+       "n": 0.6
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "rate": {
+       "n": 4.0
+      },
+      "sharp": {
+       "n": 3.0
+      },
+      "spread": {
+       "n": 0.8
+      },
+      "dens": {
+       "n": 0.4
+      },
+      "seed": 23.0
+     }
+    ]
+   },
+   {
+    "name": "drop",
+    "from": 88.0,
+    "to": 104.0,
+    "out": 0.0,
+    "pump": {
+     "pat": "x...x...x...x...",
+     "step": 0.25,
+     "decay": 0.5,
+     "depth": 0.26
+    },
+    "layers": [
+     {
+      "fx": "sparks",
+      "on": "shell",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.5
+      },
+      "c": {
+       "n": 0.75
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "rate": {
+       "n": 6.5
+      },
+      "life": {
+       "n": 1.2
+      },
+      "spread": {
+       "n": 0.25
+      },
+      "nbr": {
+       "n": 0.9
+      },
+      "loop": 0,
+      "seed": 17.0
+     },
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.32
+      },
+      "c": {
+       "n": 0.8
+      },
+      "gate": {
+       "pat": "x...x...x...x...",
+       "step": 0.25,
+       "decay": 0.6,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "blades",
+      "on": "tubes",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.3
+      },
+      "c": {
+       "n": 0.65
+      },
+      "gate": {
+       "pat": "....x.......x...",
+       "step": 0.25,
+       "decay": 0.8,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 1.0,
+       "out": 0.0
+      },
+      "step": {
+       "n": 1.0
+      },
+      "rise": {
+       "n": 0.1
+      },
+      "keep": {
+       "n": 0.0
+      },
+      "ctip": {
+       "n": 1.0
+      },
+      "rim": {
+       "n": 0.0
+      },
+      "seq": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "side": "both"
+     },
+     {
+      "fx": "twinkle",
+      "on": "shell",
+      "mix": "add",
+      "pal": "static",
+      "gain": {
+       "n": 0.08
+      },
+      "c": {
+       "n": 0.6
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "rate": {
+       "n": 4.0
+      },
+      "sharp": {
+       "n": 3.0
+      },
+      "spread": {
+       "n": 0.8
+      },
+      "dens": {
+       "n": 0.4
+      },
+      "seed": 23.0
+     },
+     {
+      "fx": "grad",
+      "on": "shell",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.045
+      },
+      "c": {
+       "n": 0.5
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "scale": {
+       "n": 3.0
+      },
+      "speed": {
+       "n": -0.5
+      },
+      "ofs": {
+       "n": 0.0
+      },
+      "warp": {
+       "n": 0.0
+      },
+      "wscale": {
+       "n": 1.0
+      },
+      "wspeed": {
+       "n": 0.0
+      },
+      "lo": {
+       "n": 0.0
+      },
+      "hi": {
+       "n": 0.7
+      },
+      "axis": "y",
+      "axis2": "x",
+      "wave": "tri"
+     }
+    ]
+   },
+   {
+    "name": "final",
+    "from": 104.0,
+    "to": 120.0,
+    "out": 0.0,
+    "pump": {
+     "pat": "x...x...x...x...",
+     "step": 0.25,
+     "decay": 0.5,
+     "depth": 0.2
+    },
+    "layers": [
+     {
+      "fx": "sparks",
+      "on": "shell",
+      "mix": "add",
+      "pal": "mix",
+      "gain": {
+       "n": 0.5
+      },
+      "c": {
+       "keys": [
+        [
+         104.0,
+         0.1
+        ],
+        [
+         108.0,
+         0.9
+        ],
+        [
+         112.0,
+         0.1
+        ],
+        [
+         116.0,
+         0.9
+        ]
+       ]
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "rate": {
+       "n": 6.0
+      },
+      "life": {
+       "n": 1.2
+      },
+      "spread": {
+       "n": 0.25
+      },
+      "nbr": {
+       "n": 0.9
+      },
+      "loop": 0,
+      "seed": 17.0
+     },
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "mix",
+      "gain": {
+       "n": 0.32
+      },
+      "c": {
+       "keys": [
+        [
+         104.0,
+         0.1
+        ],
+        [
+         108.0,
+         0.9
+        ],
+        [
+         112.0,
+         0.1
+        ],
+        [
+         116.0,
+         0.9
+        ]
+       ]
+      },
+      "gate": {
+       "pat": "x...x...x...x...",
+       "step": 0.25,
+       "decay": 0.6,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "blades",
+      "on": "tubes",
+      "mix": "add",
+      "pal": "mix",
+      "gain": {
+       "n": 0.3
+      },
+      "c": {
+       "keys": [
+        [
+         104.0,
+         0.1
+        ],
+        [
+         108.0,
+         0.9
+        ],
+        [
+         112.0,
+         0.1
+        ],
+        [
+         116.0,
+         0.9
+        ]
+       ]
+      },
+      "gate": {
+       "pat": "....x.......x...",
+       "step": 0.25,
+       "decay": 0.8,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "step": {
+       "n": 1.0
+      },
+      "rise": {
+       "n": 0.1
+      },
+      "keep": {
+       "n": 0.0
+      },
+      "ctip": {
+       "n": 1.0
+      },
+      "rim": {
+       "n": 0.0
+      },
+      "seq": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "side": "both"
+     },
+     {
+      "fx": "grad",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.045
+      },
+      "c": {
+       "n": 0.5
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "scale": {
+       "n": 3.0
+      },
+      "speed": {
+       "n": -0.25
+      },
+      "ofs": {
+       "n": 0.0
+      },
+      "warp": {
+       "n": 0.0
+      },
+      "wscale": {
+       "n": 1.0
+      },
+      "wspeed": {
+       "n": 0.0
+      },
+      "lo": {
+       "n": 0.0
+      },
+      "hi": {
+       "n": 0.7
+      },
+      "axis": "y",
+      "axis2": "x",
+      "wave": "tri"
+     }
+    ]
+   },
+   {
+    "name": "outro",
+    "from": 120.0,
+    "to": 124.0,
+    "out": 0.0,
+    "pump": null,
+    "layers": [
+     {
+      "fx": "orb",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "keys": [
+        [
+         120.0,
+         0.45
+        ],
+        [
+         122.0,
+         0.25
+        ],
+        [
+         123.5,
+         0.0
+        ]
+       ]
+      },
+      "c": {
+       "n": 0.9
+      },
+      "gate": {
+       "pat": "x.",
+       "step": 0.5,
+       "decay": 0.3,
+       "floor": 0.0
+      },
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "x": {
+       "n": 0.0
+      },
+      "y": {
+       "n": 140.0
+      },
+      "rad": {
+       "n": 10.0
+      },
+      "soft": {
+       "n": 12.0
+      },
+      "wx": {
+       "n": 0.0
+      },
+      "wy": {
+       "n": 0.0
+      },
+      "xf": {
+       "n": 0.125
+      },
+      "yf": {
+       "n": 0.125
+      },
+      "xp": {
+       "n": 0.0
+      },
+      "yp": {
+       "n": 0.25
+      },
+      "cgrad": {
+       "n": 0.0
+      }
+     }
+    ]
+   },
+   {
+    "name": "dark",
+    "from": 124.0,
+    "to": 125.0,
+    "out": 0.0,
+    "pump": null,
+    "layers": []
+   }
+  ],
+  "hits": [
+   {
+    "name": "INFECT",
+    "at": 4.0,
+    "beats": 2.0,
+    "layers": [
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "ramp": [
+        0.3,
+        0.0
+       ]
+      },
+      "c": {
+       "n": 0.85
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "sweep",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.6
+      },
+      "c": {
+       "n": 0.85
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "speed": {
+       "n": 0.25
+      },
+      "width": {
+       "n": 0.25
+      },
+      "soft": {
+       "n": 0.1
+      },
+      "cgrad": {
+       "n": 0.0
+      },
+      "from": {
+       "n": 0.0
+      },
+      "to": {
+       "n": 1.2
+      },
+      "axis": "r",
+      "shape": "p",
+      "mode": "band"
+     }
+    ]
+   },
+   {
+    "name": "RED",
+    "at": 20.0,
+    "beats": 2.0,
+    "layers": [
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "ramp": [
+        0.3,
+        0.0
+       ]
+      },
+      "c": {
+       "n": 0.75
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "sweep",
+      "on": "shell",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.6
+      },
+      "c": {
+       "n": 0.75
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "speed": {
+       "n": 0.25
+      },
+      "width": {
+       "n": 0.25
+      },
+      "soft": {
+       "n": 0.1
+      },
+      "cgrad": {
+       "n": 0.0
+      },
+      "from": {
+       "n": 0.0
+      },
+      "to": {
+       "n": 1.2
+      },
+      "axis": "r",
+      "shape": "p",
+      "mode": "band"
+     }
+    ]
+   },
+   {
+    "name": "AGAIN",
+    "at": 54.0,
+    "beats": 2.0,
+    "layers": [
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "ramp": [
+        0.3,
+        0.0
+       ]
+      },
+      "c": {
+       "n": 0.8
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "sweep",
+      "on": "shell",
+      "mix": "add",
+      "pal": "ransom",
+      "gain": {
+       "n": 0.6
+      },
+      "c": {
+       "n": 0.8
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "speed": {
+       "n": 0.25
+      },
+      "width": {
+       "n": 0.25
+      },
+      "soft": {
+       "n": 0.1
+      },
+      "cgrad": {
+       "n": 0.0
+      },
+      "from": {
+       "n": 0.0
+      },
+      "to": {
+       "n": 1.2
+      },
+      "axis": "r",
+      "shape": "p",
+      "mode": "band"
+     }
+    ]
+   },
+   {
+    "name": "WANNACRY",
+    "at": 81.0,
+    "beats": 20.0,
+    "layers": [
+     {
+      "fx": "preset",
+      "on": "face",
+      "mix": "over",
+      "pal": "ransom",
+      "gain": {
+       "n": 1.0
+      },
+      "c": {
+       "n": 0.5
+      },
+      "gate": null,
+      "env": {
+       "in": 2.0,
+       "out": 3.0
+      },
+      "name": "text",
+      "params": {
+       "text": "WANNACRY",
+       "color": [
+        255,
+        60,
+        30
+       ],
+       "speed": 133.313246,
+       "loop": false
+      },
+      "tofs": -1.407587
+     }
+    ]
+   },
+   {
+    "name": "DROP",
+    "at": 88.0,
+    "beats": 2.0,
+    "layers": [
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "white",
+      "gain": {
+       "ramp": [
+        0.3,
+        0.0
+       ]
+      },
+      "c": {
+       "n": 1.0
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "fill",
+      "on": "shell",
+      "mix": "add",
+      "pal": "white",
+      "gain": {
+       "ramp": [
+        0.24,
+        0.0
+       ]
+      },
+      "c": {
+       "n": 1.0
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "sweep",
+      "on": "shell",
+      "mix": "add",
+      "pal": "white",
+      "gain": {
+       "n": 1.0
+      },
+      "c": {
+       "n": 1.0
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "speed": {
+       "n": 0.25
+      },
+      "width": {
+       "n": 0.25
+      },
+      "soft": {
+       "n": 0.1
+      },
+      "cgrad": {
+       "n": 0.0
+      },
+      "from": {
+       "n": 0.0
+      },
+      "to": {
+       "n": 1.2
+      },
+      "axis": "r",
+      "shape": "p",
+      "mode": "band"
+     }
+    ]
+   },
+   {
+    "name": "FINAL",
+    "at": 104.0,
+    "beats": 2.0,
+    "layers": [
+     {
+      "fx": "fill",
+      "on": "rims",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "ramp": [
+        0.3,
+        0.0
+       ]
+      },
+      "c": {
+       "n": 0.85
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      }
+     },
+     {
+      "fx": "sweep",
+      "on": "shell",
+      "mix": "add",
+      "pal": "term",
+      "gain": {
+       "n": 0.6
+      },
+      "c": {
+       "n": 0.85
+      },
+      "gate": null,
+      "env": {
+       "in": 0.0,
+       "out": 0.0
+      },
+      "speed": {
+       "n": 0.25
+      },
+      "width": {
+       "n": 0.25
+      },
+      "soft": {
+       "n": 0.1
+      },
+      "cgrad": {
+       "n": 0.0
+      },
+      "from": {
+       "n": 0.0
+      },
+      "to": {
+       "n": 1.2
+      },
+      "axis": "r",
+      "shape": "p",
+      "mode": "band"
+     }
+    ]
+   }
+  ]
  }
 }
