@@ -2,20 +2,20 @@
  "track": "Aloboi - Train's Coming.mp3",
  "fps": 40,
  "duration": 101.65,
- "bpm": 170.01,
+ "bpm": 170.02,
  "beats": 288,
  "analysis": "Aloboi - Train's Coming.analysis.npz",
  "fade": 0.45,
  "accent": true,
  "pulse": 0.4,
- "lock": true,
+ "lock": false,
  "cues": [
   {
-   "start": 0.204,
-   "end": 22.791,
+   "start": 0.203,
+   "end": 22.789,
    "preset": "eyes",
    "params": {
-    "period": 5.647,
+    "period": 5.646,
     "color": [
      255,
      40,
@@ -27,8 +27,8 @@
    "gain": 2.377
   },
   {
-   "start": 22.791,
-   "end": 34.085,
+   "start": 22.789,
+   "end": 34.081,
    "preset": "blades",
    "params": {
     "period": 1.412,
@@ -54,11 +54,11 @@
     "floor": 0.1,
     "mix": "add"
    },
-   "gain": 0.688
+   "gain": 0.687
   },
   {
-   "start": 34.085,
-   "end": 45.378,
+   "start": 34.081,
+   "end": 45.374,
    "preset": "beatpulse",
    "params": {
     "color": [
@@ -86,8 +86,8 @@
    "gain": 0.772
   },
   {
-   "start": 45.378,
-   "end": 56.672,
+   "start": 45.374,
+   "end": 56.667,
    "preset": "lightning",
    "params": {
     "every": 0.8,
@@ -113,11 +113,11 @@
     "floor": 0.1,
     "mix": "add"
    },
-   "gain": 2.535
+   "gain": 2.534
   },
   {
-   "start": 56.672,
-   "end": 67.965,
+   "start": 56.667,
+   "end": 67.96,
    "preset": "comet",
    "params": {
     "period": 1.6,
@@ -147,8 +147,8 @@
    "gain": 1.73
   },
   {
-   "start": 67.965,
-   "end": 73.612,
+   "start": 67.96,
+   "end": 73.606,
    "preset": "eq",
    "params": {},
    "level": 2,
@@ -166,8 +166,8 @@
    "gain": 1.103
   },
   {
-   "start": 73.612,
-   "end": 84.906,
+   "start": 73.606,
+   "end": 84.899,
    "preset": "ripple",
    "params": {
     "period": 2.823,
@@ -182,8 +182,8 @@
    "gain": 2.272
   },
   {
-   "start": 84.906,
-   "end": 100.435,
+   "start": 84.899,
+   "end": 100.427,
    "preset": "breathe",
    "params": {
     "period": 2.823,
@@ -198,19 +198,6 @@
    "gain": 0.378
   }
  ],
- "meta": {
-  "spotify_id": "spotify:track:1Amy3FXeLtBktHpRzWNkHo",
-  "title": "Train's Coming",
-  "artists": [
-   "Aloboi"
-  ],
-  "artist": "Aloboi",
-  "album": "Just DnB Flips (Give Me More)",
-  "art": "https://i.scdn.co/image/ab67616d0000b273d04a6a7ff695e891d3292391",
-  "learned": "2026-12-04T00:19:38",
-  "align_s": 0.6377,
-  "how": "tapcap"
- },
  "scenes": {
   "v": 1,
   "src": "4482710:3457ae7a3f7292089b1e8202d8a23ab12778436e",

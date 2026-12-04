@@ -11,8 +11,8 @@
  "lock": false,
  "cues": [
   {
-   "start": 1.063,
-   "end": 31.054,
+   "start": 1.06,
+   "end": 31.051,
    "preset": "chase",
    "params": {
     "period": 3.749,
@@ -27,8 +27,8 @@
    "gain": 1.222
   },
   {
-   "start": 31.054,
-   "end": 46.049,
+   "start": 31.051,
+   "end": 46.046,
    "preset": "ripple",
    "params": {
     "period": 3.4,
@@ -43,8 +43,8 @@
    "gain": 1.637
   },
   {
-   "start": 46.049,
-   "end": 61.044,
+   "start": 46.046,
+   "end": 61.041,
    "preset": "scanner",
    "params": {
     "bounce": false,
@@ -70,8 +70,8 @@
    "gain": 1.47
   },
   {
-   "start": 61.044,
-   "end": 76.04,
+   "start": 61.041,
+   "end": 76.037,
    "preset": "split",
    "params": {
     "shell": "plasma",
@@ -92,8 +92,8 @@
    "gain": 0.48
   },
   {
-   "start": 76.04,
-   "end": 91.035,
+   "start": 76.037,
+   "end": 91.032,
    "preset": "plasma",
    "params": {},
    "level": 2,
@@ -116,8 +116,8 @@
    "gain": 0.386
   },
   {
-   "start": 91.035,
-   "end": 106.03,
+   "start": 91.032,
+   "end": 106.027,
    "preset": "blades",
    "params": {
     "period": 1.874,
@@ -142,8 +142,8 @@
    "gain": 0.943
   },
   {
-   "start": 106.03,
-   "end": 121.026,
+   "start": 106.027,
+   "end": 121.023,
    "preset": "eq",
    "params": {},
    "level": 2,
@@ -166,8 +166,8 @@
    "gain": 1.076
   },
   {
-   "start": 121.026,
-   "end": 128.523,
+   "start": 121.023,
+   "end": 128.52,
    "preset": "fire",
    "params": {},
    "level": 2,
@@ -185,8 +185,8 @@
    "gain": 0.607
   },
   {
-   "start": 128.523,
-   "end": 151.016,
+   "start": 128.52,
+   "end": 151.013,
    "preset": "matrix",
    "params": {
     "color": [
@@ -200,8 +200,8 @@
    "gain": 0.93
   },
   {
-   "start": 151.016,
-   "end": 166.012,
+   "start": 151.013,
+   "end": 166.009,
    "preset": "chase",
    "params": {
     "period": 2.2,
@@ -216,8 +216,8 @@
    "gain": 1.548
   },
   {
-   "start": 166.012,
-   "end": 181.007,
+   "start": 166.009,
+   "end": 181.004,
    "preset": "comet",
    "params": {
     "period": 4.0,
@@ -232,8 +232,8 @@
    "gain": 1.602
   },
   {
-   "start": 181.007,
-   "end": 196.002,
+   "start": 181.004,
+   "end": 195.999,
    "preset": "spiral",
    "params": {
     "period": 6.0
@@ -243,8 +243,8 @@
    "gain": 0.251
   },
   {
-   "start": 196.002,
-   "end": 212.872,
+   "start": 195.999,
+   "end": 212.869,
    "preset": "wipe",
    "params": {
     "period": 1.874,

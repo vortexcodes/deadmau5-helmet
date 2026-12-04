@@ -2,17 +2,17 @@
  "track": "ODESZA - Say My Name.mp3",
  "fps": 40,
  "duration": 262.96,
- "bpm": 115.01,
+ "bpm": 115.0,
  "beats": 504,
  "analysis": "ODESZA - Say My Name.analysis.npz",
  "fade": 0.45,
  "accent": true,
  "pulse": 0.4,
- "lock": true,
+ "lock": false,
  "cues": [
   {
-   "start": 0.099,
-   "end": 41.836,
+   "start": 0.04,
+   "end": 41.823,
    "preset": "comet",
    "params": {
     "period": 4.174,
@@ -27,8 +27,8 @@
    "gain": 1.147
   },
   {
-   "start": 41.836,
-   "end": 58.53,
+   "start": 41.823,
+   "end": 58.518,
    "preset": "wipe",
    "params": {
     "period": 1.043,
@@ -58,8 +58,8 @@
    "gain": 0.412
   },
   {
-   "start": 58.53,
-   "end": 75.225,
+   "start": 58.518,
+   "end": 75.214,
    "preset": "chase",
    "params": {
     "period": 2.2,
@@ -74,8 +74,8 @@
    "gain": 1.534
   },
   {
-   "start": 75.225,
-   "end": 91.92,
+   "start": 75.214,
+   "end": 91.909,
    "preset": "matrix",
    "params": {
     "color": [
@@ -89,8 +89,8 @@
    "gain": 1.124
   },
   {
-   "start": 91.92,
-   "end": 100.267,
+   "start": 91.909,
+   "end": 100.256,
    "preset": "scanner",
    "params": {
     "bounce": false,
@@ -106,8 +106,8 @@
    "gain": 1.832
   },
   {
-   "start": 100.267,
-   "end": 116.962,
+   "start": 100.256,
+   "end": 116.952,
    "preset": "gradient",
    "params": {
     "period": 4.174,
@@ -127,8 +127,8 @@
    "gain": 0.2
   },
   {
-   "start": 116.962,
-   "end": 133.656,
+   "start": 116.952,
+   "end": 133.647,
    "preset": "comet",
    "params": {
     "period": 4.0,
@@ -143,8 +143,8 @@
    "gain": 1.525
   },
   {
-   "start": 133.656,
-   "end": 142.004,
+   "start": 133.647,
+   "end": 141.994,
    "preset": "wipe",
    "params": {
     "period": 2.087,
@@ -164,8 +164,8 @@
    "gain": 0.2
   },
   {
-   "start": 142.004,
-   "end": 158.698,
+   "start": 141.994,
+   "end": 158.69,
    "preset": "chase",
    "params": {
     "period": 2.2,
@@ -180,8 +180,8 @@
    "gain": 0.872
   },
   {
-   "start": 158.698,
-   "end": 175.393,
+   "start": 158.69,
+   "end": 175.385,
    "preset": "earspin",
    "params": {
     "period": 2.4,
@@ -196,8 +196,8 @@
    "gain": 1.628
   },
   {
-   "start": 175.393,
-   "end": 183.74,
+   "start": 175.385,
+   "end": 183.733,
    "preset": "matrix",
    "params": {
     "color": [
@@ -211,11 +211,11 @@
    "gain": 1.658
   },
   {
-   "start": 183.74,
-   "end": 200.435,
+   "start": 183.733,
+   "end": 200.428,
    "preset": "ripple",
    "params": {
-    "period": 8.347,
+    "period": 8.348,
     "color": [
      0,
      180,
@@ -227,8 +227,8 @@
    "gain": 5.0
   },
   {
-   "start": 200.435,
-   "end": 217.13,
+   "start": 200.428,
+   "end": 217.123,
    "preset": "comet",
    "params": {
     "period": 1.6,
@@ -253,8 +253,8 @@
    "gain": 1.406
   },
   {
-   "start": 217.13,
-   "end": 233.824,
+   "start": 217.123,
+   "end": 233.818,
    "preset": "rainbow",
    "params": {
     "period": 6.0
@@ -279,8 +279,8 @@
    "gain": 0.406
   },
   {
-   "start": 233.824,
-   "end": 260.953,
+   "start": 233.818,
+   "end": 260.948,
    "preset": "gradient",
    "params": {
     "period": 14.0,
@@ -300,19 +300,6 @@
    "gain": 0.2
   }
  ],
- "meta": {
-  "spotify_id": "spotify:track:1LeItUMezKA1HdCHxYICed",
-  "title": "Say My Name",
-  "artists": [
-   "ODESZA"
-  ],
-  "artist": "ODESZA",
-  "album": "In Return",
-  "art": "https://i.scdn.co/image/ab67616d0000b273dbd801e562b7a9474ce8bae2",
-  "learned": "2026-12-04T00:27:43",
-  "align_s": 0.4801,
-  "how": "tapcap"
- },
  "scenes": {
   "v": 1,
   "src": "11596482:824a6c871a4ea7b5e0b1404eb72ade1bd30d5e95",
