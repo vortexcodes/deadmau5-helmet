@@ -41,20 +41,20 @@ PRESETS = [{"at": 0, "name": "spectrum"}, {"at": 22, "name": "bloom"}, {"at": 40
 ROWS = {"spec": (8, 118), "level": (132, 82), "bands": (220, 134), "flux": (360, 142), "bpm": (508, 112)}
 
 CAPTIONS = [
-    (0, "spec", "No analysis file here",
-     "The page knows nothing about this song ahead of time. All it gets is the last 23 ms of sound, 50 times a second."),
-    (10, "bands", "The same three bands as a show, worked out on the spot",
+    (0, "spec", "Working it out live",
+     "The page doesn't know this song ahead of time. It just hears tiny slivers of sound, 50 times a second."),
+    (10, "bands", "Bass, mids and highs, on the fly",
      "It can't scale them against the whole song, because it has only heard what's played so far."),
-    (17, "level", "Loudness with no reference",
-     "It keeps a running quiet mark and loud mark and places the current reading between them, so it works at any volume."),
-    (24, "flux", "A beat is a jump well above the recent average",
-     "The spectrum's rise has to clear the mean plus 1.4 standard deviations of the last 5 seconds, at least 0.16 s after the last beat."),
+    (17, "level", "Loudness at any volume",
+     "It keeps track of the quietest and loudest it's heard lately and compares to those, so volume doesn't matter."),
+    (24, "flux", "Spotting beats",
+     "A beat is when the sound jumps way above what it's been doing for the last 5 seconds."),
     (30, "flux", "When the kick stops, it gets less sure",
-     "Voices and synths can still trip it. The beat position just free-runs from whatever it last called a beat."),
-    (40, "bpm", "The tempo is the median gap between beats",
-     "It reads 130 on this 128 song because it only looks every 20 ms, so the gaps it measures come in steps."),
-    (50, "bpm", "What it doesn't know",
-     "Where bar 1 is, or what's coming next. There's no delay correction either. That's why the song shows get measured ahead of time."),
+     "Voices and synths can still set it off. Otherwise it just keeps counting from the last beat it heard."),
+    (40, "bpm", "Guessing the tempo",
+     "It times the gaps between beats. It says 130 on this 128 song since it only checks 50 times a second."),
+    (50, "bpm", "What it can't do",
+     "It can't tell where a bar starts or what's coming next. That's why the real song shows are worked out ahead of time."),
 ]
 
 
@@ -164,7 +164,7 @@ def main():
         # the spectrum right now, log frequency
         y, hh = ROWS["spec"]
         s = db[k]
-        d.text((x0, y), "SPECTRUM NOW  fftSize 1024, 50 times a second", font=F.F_SMALL, fill=DIM)
+        d.text((x0, y), "THE SOUND RIGHT NOW, LOW TO HIGH", font=F.F_SMALL, fill=DIM)
         bins = np.arange(1, len(s))
         fx = np.log(bins * hz / 30.0) / np.log(16000 / 30.0)
         pts = [(x0 + float(a) * w, y + hh - float(np.clip((v + 100) / 80, 0, 1)) * (hh - 22))
@@ -193,7 +193,7 @@ def main():
 
         # flux, threshold, onsets
         y, hh = ROWS["flux"]
-        d.text((x0, y), "SPECTRAL FLUX, THRESHOLD, AND EVERY BEAT IT CALLED", font=F.F_SMALL, fill=DIM)
+        d.text((x0, y), "JUMPS IN THE SOUND, AND EVERY BEAT IT CALLED", font=F.F_SMALL, fill=DIM)
         scroll_line(d, x0, y + 22, w, hh - 40, ts, A["flux"] / flux_top, now, (150, 158, 168))
         scroll_line(d, x0, y + 22, w, hh - 40, ts, A["thr"] / flux_top, now, (214, 78, 88), 2)
         for tt in ts[onset & (ts > now - SPAN) & (ts <= now)]:

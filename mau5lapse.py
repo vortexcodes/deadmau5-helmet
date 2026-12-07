@@ -38,13 +38,13 @@ SIZE = (1280, 720)
 # name -> (glob, caption, how many frames each one is held for)
 ACTS = [
     ("calibration", os.path.join(CAL, "timelapse", "f*.jpg"),
-     "Calibration · the helmet comes up, one strip at a time", 1),
+     "Setup · the helmet lights up, one strip at a time", 1),
     ("locate", None,                       # filled from the same pool
-     "Localisation · every LED lit alone and measured", 1),
+     "Finding the LEDs · each lit alone and measured", 1),
     ("baralign", os.path.join(CAL, "baralign", "s*.jpg"),
-     "Alignment · a straight bar swept down the map", 3),
+     "Map check · a flat bar swept down the helmet", 3),
     ("review", os.path.join(CAL, "review", "*_[0-9].jpg"),
-     "Presets · 34 of them, photographed on the helmet", 4),
+     "Effects · all 34, photographed on the helmet", 4),
 ]
 
 
@@ -154,7 +154,7 @@ def add_frames(files, cap, hold, outdir, start, do_level, sub="",
 
 
 def accumulate(files, outdir, start, hold=1, gain=1.0, keep_above=0.0,
-               bg=None, caption_fmt="Localisation \u00b7 %d of %d LEDs measured"):
+               bg=None, caption_fmt="Finding the LEDs \u00b7 %d of %d measured"):
     """Each frame adds its LED to the ones before it.
 
     This is the calibration's own explanation of itself.  Every frame
@@ -185,7 +185,7 @@ def accumulate(files, outdir, start, hold=1, gain=1.0, keep_above=0.0,
         frame = Image.fromarray(out)
         if frame.size != SIZE:
             frame = frame.resize(SIZE, Image.LANCZOS)
-        caption(frame, "Localisation \u00b7 every LED lit alone, once",
+        caption(frame, "Finding the LEDs \u00b7 each lit alone, once",
                 caption_fmt % (n, 622))
         for i in range(hold):
             frame.save(os.path.join(outdir, "%06d.jpg" % (start + i)), quality=88)
@@ -271,7 +271,7 @@ def build_explainer(tmp, fps, cal=CAL):
     the difference is why any of this exists.
     """
     n = 0
-    n = title_card("Where are the LEDs?",
+    n = title_card("Finding the LEDs",
                    "The CAD has every pocket, but it can't tell me which LED "
                    "went in which one.", int(fps * 2.6), tmp, n)
     n = title_card("One at a time",
@@ -283,7 +283,7 @@ def build_explainer(tmp, fps, cal=CAL):
 
     bars = sorted(glob.glob(os.path.join(cal, "baralign", "s*.jpg")))
     if bars:
-        n = title_card("Is the map straight?",
+        n = title_card("Checking the map",
                        "I swept a flat bar down the helmet. If the map is right, "
                        "the line stays straight.", int(fps * 2.4), tmp, n)
         n, _ = add_frames(bars, "A straight bar swept down the map",
@@ -291,14 +291,14 @@ def build_explainer(tmp, fps, cal=CAL):
 
     rev = sorted(glob.glob(os.path.join(cal, "review", "*_[0-9].jpg")))
     if rev:
-        n = title_card("Then every effect, on the helmet",
-                       "I froze each one for a photo and subtracted a dark "
-                       "frame, so you only see the LEDs.",
+        n = title_card("Every effect on the helmet",
+                       "I froze each one for a photo and removed the "
+                       "background so you only see the LEDs.",
                        int(fps * 2.4), tmp, n)
         if len(rev) > 320:
             step = len(rev) / 320.0
             rev = [rev[int(i * step)] for i in range(320)]
-        n, _ = add_frames(rev, "The presets, photographed one at a time", 4, tmp,
+        n, _ = add_frames(rev, "Each effect, photographed one at a time", 4, tmp,
                           n, True, "frame %d of %d")
 
     n = title_card("vortex1.dev/mau5-simulator.html",

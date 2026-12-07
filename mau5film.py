@@ -356,8 +356,8 @@ def s_night(M, n):
     # between its title cards at 2.3 s and 10.8 s
     for im in footage(src, 2.6, 10.6, n):
         yield foot(im, "The first night",
-                   "Before I had a camera set up, I lit each strip in turn and wrote down its first "
-                   "and last LED: %d sections." % secs)
+                   "Before I had a camera, I lit each strip in turn and wrote down its first "
+                   "and last LED. %d sections." % secs)
 
 
 def s_locate(M, n):
@@ -394,7 +394,7 @@ def s_mistake(M, n):
         label(d, (64, 140), "from the side: red is where it put each LED,", INK2, F_BODY)
         label(d, (64, 170), "grey is where the print has room for one", INK2, F_BODY)
         if t > 0.55:
-            label(d, (64, 230), "matched the camera it came from to 0.02 px", RED, F_BODY)
+            label(d, (64, 230), "matched its own camera almost exactly", RED, F_BODY)
             label(d, (64, 260), "the ears came out flat, every LED at the same depth", RED, F_BODY)
         yield foot(im, "It only looked right from the front",
                    "My camera was in front. From the side, most LEDs sat between slots, "
@@ -443,7 +443,7 @@ def s_cameras(M, n):
             label(d, (x0 + 20, y0 + h - 32), "160 mm", MUTED, F_SMALL)
             label(d, (x0 + w - 20, y0 + h - 32), "190", MUTED, F_SMALL, "ra")
             if t > 0.6:
-                label(d, (x0 + 14, y0 + h + 14), "measured median: %.1f mm"
+                label(d, (x0 + 14, y0 + h + 14), "typical: %.1f mm"
                       % np.median(r), INK, F_BODY)
         yield foot(im, "A second camera, 34 degrees away",
                    "With two views I can work out where an LED really is in 3D. The shell LEDs came "
@@ -494,7 +494,7 @@ def s_align(M, n):
         if k:
             g = grp[k - 1]
             nm = order_names[g][6:9]
-            label(d, (60, 50), "Which slot is each LED in?", (232, 235, 238), F_MID)
+            label(d, (60, 50), "Finding each LED's slot", (232, 235, 238), F_MID)
             label(d, (64, 122), "LED %d  ·  strip %s" % (k - 1, nm), (210, 168, 90), F_BODY)
             if 124 <= k - 1 <= 140:
                 x, y = S[empty[0]]
@@ -513,7 +513,7 @@ def s_align(M, n):
                     "2 px  (the first map: 15)"]
             for j, s in enumerate(rows):
                 label(d, (x0 + 20, y0 + 20 + j * 44), s, (232, 235, 238, a), F_BODY)
-        yield foot(im, "Lining the chain up with the wiring",
+        yield foot(im, "Lining the LEDs up with the wiring",
                    "Each LED has to be the next slot on its strip, skip an empty one, or start "
                    "the next strip from either end. No slot gets used twice.")
 
@@ -551,16 +551,16 @@ def s_walk(M, n):
         if t >= 1:
             for s in diff:
                 d.line([X(s), 210, X(s), 450], fill=RED, width=2)
-            label(d, (x0, 470), "%d strips from the cameras, %d from the walk: %d boundaries "
-                  "in exactly the same place" % (len(cam_starts), len(walk_starts), len(both)),
+            label(d, (x0, 470), "%d strips from the cameras and %d from my notes, "
+                  "%d starting in the same place" % (len(cam_starts), len(walk_starts), len(both)),
                   INK, F_EM)
             label(d, (x0, 502), "the one difference (red) is a single LED among the two-LED "
                   "strips at the chin", MUTED, F_BODY)
-        label(d, (x0, 160), "chain index 0", MUTED, F_SMALL)
+        label(d, (x0, 160), "LED 0", MUTED, F_SMALL)
         label(d, (x1, 160), "397", MUTED, F_SMALL, "ra")
-        yield foot(im, "The notes from the first night had it right",
-                   "The shell ends at 397, one strip has 11 LEDs, and the mount strips run out of order. "
-                   "My first map had overwritten all three with the CAD's numbers.")
+        yield foot(im, "My notes from the first night were right",
+                   "The shell ends at LED 397, one strip has 11 LEDs, and the ear mount strips run out of order. "
+                   "My first map used the CAD's numbers for all three.")
 
 
 def s_ears(M, n):
@@ -592,7 +592,7 @@ def s_ears(M, n):
             d = ImageDraw.Draw(im, "RGBA")
             d.rectangle([40, 30, 640, 130], fill=(242, 244, 245, 230))
             label(d, (60, 40), "The CAD's ears, on a photo", INK, F_TITLE)
-            label(d, (60, 88), "red: the CAD outline, drawn through the high camera", INK2, F_BODY)
+            label(d, (60, 88), "red: the CAD outline, seen from the high camera", INK2, F_BODY)
         else:
             t = (i - half) / max(n - half - 1, 1)
             v = View(20, 18, 0.9, cx=910)

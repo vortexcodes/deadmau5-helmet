@@ -40,31 +40,31 @@ ROWS = {
     "levels": (490, 44),
     "grid": (540, 80),
 }
-LABEL = {"show": "SCENES AND HITS, WRITTEN BY HAND IN BARS", "bass": "BASS  30 to 170 Hz", "mid": "MID  170 to 2200 Hz",
-         "high": "HIGH  2200 to 10000 Hz", "energy": "LOUDNESS (line) AND ONSETS (fill)",
-         "chroma": "CHROMA, ONE COLUMN A BAR", "levels": "ENERGY LEVEL PER BAR, AND SECTIONS",
-         "grid": "BEAT GRID"}
+LABEL = {"show": "SCENES AND HITS, WRITTEN BY HAND", "bass": "BASS", "mid": "MIDS",
+         "high": "HIGHS", "energy": "LOUDNESS AND NEW SOUNDS",
+         "chroma": "NOTES IN EACH BAR", "levels": "ENERGY LEVEL PER BAR, AND SECTIONS",
+         "grid": "BEATS"}
 
 # from-bar, rows to light up, title, caption
 BEATS = [
-    (5, None, "What's stored for one song",
-     "This is The Veldt, 170 seconds long. The analysis file is 185 kB and holds no audio. Here's everything in it."),
-    (9, ("grid",), "The beat grid comes first",
-     "363 beats and 91 bars, as a list of times. In this song bar b starts at 0.043 + 1.875 b seconds. I measured it against the audio."),
-    (13, ("bass",), "Three frequency bands, 40 times a second",
-     "The solid shape is how loud the band is compared to the rest of the song. The bright ticks show how hard it just jumped."),
+    (5, None, "What I store for a song",
+     "This is The Veldt. Each song gets a small file about it, with no actual audio. Here's what's in it."),
+    (9, ("grid",), "Where the beats land",
+     "A list of every beat and bar, 363 beats in this song. I checked it against the real audio."),
+    (13, ("bass",), "Bass, mids and highs",
+     "The solid shape is how loud that band is compared to the rest of the song. The bright ticks are sudden hits."),
     (17, ("mid", "high"), "Mid and high work the same way",
-     "Each band is scaled against itself. Otherwise the top end would never register next to the bass."),
-    (21, ("energy",), "Loudness and onsets",
-     "Loudness goes on the controller. No show reads the onset curve anymore. It's left over from the tempo search."),
-    (25, ("chroma",), "Chroma is the harmony",
-     "How much of each of the 12 notes is in each bar. You can see the 8-bar chord loop, and that's what the ears play."),
+     "Each band is measured against itself, or the highs would never show up next to the bass."),
+    (21, ("energy",), "Overall loudness",
+     "The loudness line goes on the helmet. The fill marks where new sounds start, and no show uses it now."),
+    (25, ("chroma",), "The notes in each bar",
+     "How much of each of the 12 notes is in each bar. You can see the 8 bar chord loop the ears play."),
     (29, ("levels",), "Levels and sections",
-     "Each bar gets ranked 0 to 3, then grouped into sections. Only the automatic fallback show uses these."),
-    (33, ("show",), "The scene list is what really plays",
-     "22 scenes and 88 hits, in bars. A frame only needs the grid, and 5 places in this show also read a band curve."),
-    (37, None, "On the helmet this comes to 14 kB",
-     "7 curves stored as bytes at 10 Hz, plus beats, bars and chroma. The MP3 stays on the phone and the lights follow its clock."),
+     "Each bar gets an energy level, 0 to 3, then they're grouped. Only the automatic backup show uses it."),
+    (33, ("show",), "The show itself",
+     "22 scenes and 88 hits, placed by bar. Mostly they just follow the beats, and a few spots follow a band too."),
+    (37, None, "What the helmet gets",
+     "A tiny version of all this. The song plays from the phone, and the lights keep time with it."),
 ]
 
 
