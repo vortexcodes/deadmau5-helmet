@@ -159,23 +159,23 @@ class Walkthrough:
                       (("smile", (70, 230, 210)), ("heart", (255, 50, 90)), ("skull", (235, 235, 235)))]
         self.scenes = [
             (6.5, self.title, "Mau5head",
-             "I built and programmed this helmet. First, what all the parts are. Then every song it has a show for, with the song playing."),
+             "I built and programmed this helmet. First I'll show what each part does, then every song it has a show for."),
             (7.5, self.wire, "One wire",
-             "%d lights on one long wire, in order. A phone draws every frame and sends it to the controller in the helmet over Wi-Fi, about 25 times a second." % c["all"]),
+             "All %d lights run on one long wire. A phone sends the helmet a new frame over Wi-Fi about 25 times a second." % c["all"]),
             (7.5, self.dome, "The dome",
              "%d LEDs over the forehead and eyes, behind a printed shell. It's the closest thing to a screen on here, so faces, animals and words go on it." % c["dome"]),
             (7.5, self.lower, "The jaw",
              "%d more around the sides and chin. There are no lights across the middle because that's the visor, where I see out, so a mouth has to live down here." % c["jaw"]),
             (8.0, self.tubes_, "Ear tubes",
-             "Each ear has three straight tubes, %d LEDs per ear. Light can shoot up a tube from the head outward, so they read as blades. Good for a snare." % c["tube"]),
+             "Each ear has three straight tubes, %d LEDs per ear. Light can shoot up a tube from the head outward like a blade, which works for snares." % c["tube"]),
             (6.5, self.rim, "Ear rims",
-             "Around the edge of each ear is a thin ring of %d bare LEDs. They're the small, sharp points of light, and good for a kick." % c["rim"]),
-            (9.0, self.band, "Played like a band",
-             "Each song gets its own job for each part. A common split is kick on the rims, snare up the tubes, melody on the dome and bass in the jaw."),
+             "Around the edge of each ear is a ring of %d bare LEDs. They make small, sharp points of light that work well for the kick." % c["rim"]),
+            (9.0, self.band, "Each part's job",
+             "Every song gives each part its own job. Often that's kick on the rims, snare up the tubes, melody on the dome and bass in the jaw."),
             (9.0, self.power, "The power limit",
-             "It can't all be bright. It can burst to 1 amp but only hold about 0.3 for long, and when the ears get loud the limiter takes it from the dome, so dark is part of every show."),
-            (6.5, self.read, "Next: the shows",
-             "These are simulated: the real show code and power limiter, drawn on the measured LED map, not filmed. The panel says what each part is doing for that song."),
+             "It can't all be bright at once. It can push 1 amp for a moment but only about 0.3 for long, so when the ears get loud the dome gets dimmer."),
+            (6.5, self.read, "The shows",
+             "This part is a simulation using the real show code and a map of every LED. The panel on the right says what each part is doing."),
         ]
         self.length = sum(s[0] for s in self.scenes)
 
@@ -307,9 +307,9 @@ class Walkthrough:
                 d.line([x - 6, yy, x + bw + 16, yy], fill=TEXT2, width=2)
                 d.text((x + bw + 26, yy - 15), lab, font=F_SMALL, fill=TEXT2)
         elif fn == self.read:
-            for lab, tx in (("BPM, BAR, BEAT", "where the song is. Every show is written by hand against the song's own bars."),
+            for lab, tx in (("BPM, BAR, BEAT", "where the song is. I wrote every show by hand to match the song's bars."),
                             ("EARS, DOME, JAW", "what each part is doing right now."),
-                            ("mA", "the current after the limiter.")):
+                            ("mA", "the power going to the LEDs.")):
                 d.text((x, y), lab, font=F_SMALL, fill=AMBER)
                 y += 36
                 for ln in wrap(d, tx, F_BODY, w):

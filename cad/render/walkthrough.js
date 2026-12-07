@@ -501,7 +501,7 @@ function chapter(c) { CH.push(c); }
 // 1. the whole helmet
 chapter({
   id: 'helmet', dur: 8, head: 'The helmet',
-  caps: [[0.5, 7.7, 'My helmet as CAD: a 354 mm sphere and two big ears. The LEDs are lit where they really are, 621 of them.']],
+  caps: [[0.5, 7.7, 'This is my helmet in CAD, a big ball with two ears. All 621 LEDs are lit right where they sit.']],
   stats: [[1.0, 7.5, '621', 'LEDs on the real helmet']],
   f(t) {
     uLed.value = 1; updateLeds(t + 2);
@@ -511,9 +511,9 @@ chapter({
 
 // 2. the CAD is code
 chapter({
-  id: 'code', dur: 13, head: 'The CAD is code',
-  caps: [[0.4, 6.4, 'Nothing was drawn by hand. One Python file builds every part from about 150 named numbers.'],
-         [6.5, 12.7, 'To thicken the ears I change one number and rerun it. About 90 seconds, every part rebuilt.']],
+  id: 'code', dur: 13, head: 'Designing it',
+  caps: [[0.4, 6.4, 'I designed every part in one Python script, so all the sizes live in one place.'],
+         [6.5, 12.7, 'Making the ears thicker was one change, and every part rebuilt itself.']],
   f(t) {
     const k = S(t, 8.3, 9.4) * (1 - S(t, 11.2, 12.1));
     Object.values(P).forEach(p => { p.edge = 0.3; });
@@ -554,9 +554,9 @@ chapter({
 // 3. shell
 chapter({
   id: 'shell', dur: 14, cuts: [9.3], head: 'The shell',
-  caps: [[0.4, 4.9, 'Two halves, split just below the equator so each fits the Prusa XL.'],
-         [5.0, 9.2, 'The CAD has 948 LED windows, and I only use the front ones.'],
-         [9.3, 13.7, 'Each pocket leaves 2 mm of skin, so the plastic glows evenly.']],
+  caps: [[0.4, 4.9, 'The shell is split in two so each half fits on the printer.'],
+         [5.0, 9.2, 'It has spots for 948 LEDs. I only fill the front ones.'],
+         [9.3, 13.7, 'A thin layer of plastic over each LED makes it glow evenly.']],
   stats: [[5.2, 7.1, '948', 'LED windows in the CAD'], [7.3, 9.0, '398', 'of them used on the shell']],
   f(t) {
     hide([...EARS, ...TUBES, 'visor', ...MAG_V, ...CAPS, ...PLATES, 'crown', ...SPACERS, 'tray', 'hat']);
@@ -602,9 +602,9 @@ function placeEar(i, peg, tube, top) {  // peg: whole ear along u; tube, top: fu
 const EAR = 1;
 chapter({
   id: 'ears', dur: 14, cuts: [4.5, 9.5], head: 'The ears',
-  caps: [[0.4, 4.5, 'Two clear PETG halves, 60 mm at the centre and 26 at the rim.'],
+  caps: [[0.4, 4.5, 'Each ear is two clear plastic halves, thickest in the middle.'],
          [4.6, 9.4, 'My first ear snapped on its layer lines, so three tubes now cross the joint.'],
-         [9.5, 13.7, 'The peg goes 32 mm into a socket in the shell, with four 10-32s.']],
+         [9.5, 13.7, 'Each ear’s peg slides into a socket in the shell and screws in.']],
   f(t) {
     hide(['visor', ...MAG_V, ...CAPS, ...PLATES, 'crown', ...SPACERS, 'tray', 'hat', 'earTop0', 'earBot0', 'tube0', 'tube1', 'tube2']);
     const e = D.ears[EAR], eZ = D.ear_zc;
@@ -652,9 +652,9 @@ chapter({
 // 5. visor
 chapter({
   id: 'visor', dur: 15, cuts: [6.0, 10.2], head: 'The visor',
-  caps: [[0.4, 5.9, 'The visor sits behind the mouth slot: a 2 mm band of a smaller sphere on 12 mm pins.'],
-         [6.0, 10.1, 'It swings up 40 degrees. Magnets hold it shut and hold it open.'],
-         [10.2, 14.7, '2.9 mm holes, 55% open. Printed black, I can see out and people can’t see in.']],
+  caps: [[0.4, 5.9, 'The visor is a thin curved band behind the mouth slot, hung on pins.'],
+         [6.0, 10.1, 'It flips up, and magnets hold it either shut or open.'],
+         [10.2, 14.7, 'Printed black with tiny holes, so I can see out and people can’t see in.']],
   stats: [[10.6, 14.4, '55%', 'open']],
   f(t) {
     hide([...EARS, ...TUBES, ...PLATES, 'crown', ...SPACERS, 'tray', 'hat']);
@@ -687,8 +687,8 @@ chapter({
 // 6. hard hat
 chapter({
   id: 'hat', dur: 11, cuts: [5.3], head: 'The hard hat',
-  caps: [[0.4, 5.2, 'It weighs about 4.5 kg, so it rides on a hard hat bolted inside the crown.'],
-         [5.3, 10.7, 'Spacer stacks set the height. The hat here is a reference shape, not my actual 3M one.']],
+  caps: [[0.4, 5.2, 'It weighs about 4.5 kg, so a hard hat bolted inside carries it.'],
+         [5.3, 10.7, 'Stacks of spacers set the height. This hat is a stand-in for my real 3M one.']],
   stats: [[0.9, 4.9, '4.5 kg', 'carried by the hat’s suspension']],
   f(t) {
     hide([...EARS, ...TUBES, ...PLATES, 'tray', ...CAPS]);
@@ -722,7 +722,7 @@ chapter({
 // 7. tray
 chapter({
   id: 'tray', dur: 7, head: 'The electronics tray',
-  caps: [[0.4, 6.7, 'A flat tray on two bosses, with the power jack hole beside it. The controller isn’t in the CAD.']],
+  caps: [[0.4, 6.7, 'This tray holds the electronics, next to the hole for the power plug.']],
   f(t) {
     hide([...EARS, ...TUBES, 'visor', ...MAG_V, ...CAPS, 'crown', ...SPACERS, 'hat', ...PLATES, ...MAG_S, 'shellT']);
     setSection(true, [0, 1, 0], -36);      // keep the back of the helmet, look at the inside of it
@@ -770,8 +770,8 @@ chapter({
   caps: [[0.4, 4.5, 'Ears off first, then each opens into two halves and three tubes.'],
          [4.6, 7.5, 'The shell splits and six plates come off.'],
          [7.6, 11.7, 'Visor and caps forward, then the spacers, hat and tray.'],
-         [11.8, 17.9, 'That’s the whole helmet. Screws, inserts and filament stubs aren’t drawn.'],
-         [18.0, 20.5, 'Back in build order: visor, then caps.'],
+         [11.8, 17.9, 'That’s every part. The screws and other little bits aren’t shown.'],
+         [18.0, 20.5, 'Back together now. Visor, then caps.'],
          [20.6, 22.1, 'The shell closes.'],
          [22.2, 25.0, 'Tubes into the ears, ears into the sockets.'],
          [25.1, 27.6, 'Then the hat and the tray.']],
@@ -806,8 +806,8 @@ chapter({
 // 9. wall mount
 chapter({
   id: 'wall', dur: 11, head: 'The wall mount',
-  caps: [[0.4, 5.7, 'Felt pads cup the shell, and a dome on a post takes the hat’s suspension.'],
-         [5.8, 10.7, 'Three screws into one stud, and the helmet’s back sits 28 mm off the wall.']],
+  caps: [[0.4, 5.7, 'Felt pads hold the shell, and a dome on a post stands in for my head.'],
+         [5.8, 10.7, 'Three screws go into a stud, and the helmet sits just off the wall.']],
   f(t) {
     fade(WALL, 1); P.hat.fade = 1;
     const hel = 245 * (1 - S(t, 2.0, 5.4));
@@ -829,7 +829,7 @@ chapter({
 // 10. the end
 chapter({
   id: 'end', dur: 5, head: 'mau5head',
-  caps: [[0.5, 4.4, 'The STEP files and the code that makes them are in the repo.']],
+  caps: [[0.5, 4.4, 'The CAD files and the code are all in the repo.']],
   f(t) {
     uLed.value = 1; updateLeds(t + 50);
     setCam(camAt([[0, -36, 8, 1620, 0, 0, 118], [5, -14, 11, 1660, 0, 0, 118]], t));
