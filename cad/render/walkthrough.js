@@ -806,7 +806,7 @@ chapter({
 // 9. wall mount
 chapter({
   id: 'wall', dur: 11, head: 'The wall mount',
-  caps: [[0.4, 5.7, 'Felt pads hold the shell, and a dome on a post stands in for my head.'],
+  caps: [[0.4, 5.7, 'Felt pads hold the shell, and the hard hat’s headband sits on a dome on a post.'],
          [5.8, 10.7, 'Three screws go into a stud, and the helmet sits just off the wall.']],
   f(t) {
     fade(WALL, 1); P.hat.fade = 1;
